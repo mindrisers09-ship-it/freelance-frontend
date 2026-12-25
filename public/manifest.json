@@ -1,0 +1,21 @@
+
+{
+  "short_name": "CertED",
+  "name": "CertED Technologies",
+  "icons": [
+    {
+      "src": "logo_certed.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "logo_certed.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0B2D6B",
+  "background_color": "#FFFFFF"
+}

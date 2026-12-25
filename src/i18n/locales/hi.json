@@ -1,0 +1,96 @@
+
+{
+  "navbar": {
+    "home": "होम",
+    "findWork": "काम खोजें",
+    "findWorkDescription": "अपना अगला ट्रेनिंग अवसर खोजें",
+    "findJobs": "जॉब्स खोजें",
+    "findJobsDescription": "उपलब्ध ट्रेनर जॉब्स देखें",
+    "freelanceProjects": "फ्रीलांस प्रोजेक्ट्स",
+    "freelanceProjectsDescription": "लचीले फ्रीलांस अवसर खोजें",
+    "findFreelancers": "फ्रीलांसर्स खोजें",
+    "hireTrainers": "ट्रेनर्स हायर करें",
+    "applications": "आवेदन",
+    "login": "लॉग इन",
+    "joinTrainer": "ट्रेनर के रूप में जुड़ें",
+    "notifications": "सूचनाएँ",
+    "myAccount": "मेरा अकाउंट",
+    "dashboard": "डैशबोर्ड",
+    "myProfile": "मेरी प्रोफ़ाइल",
+    "myApplications": "मेरे आवेदन",
+    "settings": "सेटिंग्स",
+    "signOut": "साइन आउट"
+  },
+
+  "common": {
+    "account": "अकाउंट",
+    "userAccount": "यूज़र अकाउंट",
+    "search": "खोजें",
+    "filter": "फ़िल्टर",
+    "location": "स्थान",
+    "experience": "अनुभव",
+    "apply": "अभी आवेदन करें",
+    "viewProfile": "प्रोफ़ाइल देखें",
+    "selectLanguage": "भाषा चुनें",
+    "mainNavigation": "मुख्य नेविगेशन",
+    "mobileNavigation": "मोबाइल नेविगेशन",
+    "openMenu": "मेन्यू खोलें",
+    "closeMenu": "मेन्यू बंद करें"
+  },
+
+  "home": {
+    "title": "सही फ्रीलांस ट्रेनर खोजें",
+    "subtitle": "अपनी ट्रेनिंग आवश्यकताओं के लिए अनुभवी ट्रेनर्स से जुड़ें",
+    "search": "ट्रेनर खोजें",
+    "browseJobs": "जॉब्स देखें"
+  },
+  "login": {
+    "welcomeBadge": "CERTED में आपका स्वागत है",
+    "heroTitle1": "सीखने को",
+    "heroHighlight1": " सशक्त बनाएं।",
+    "heroTitle2": "करियर को",
+    "heroHighlight2": " बेहतर बनाएं।",
+    "heroDescription": "अपने CertED अकाउंट में लॉग इन करें और एक ही शक्तिशाली प्लेटफ़ॉर्म से अपनी ट्रेनिंग, लर्निंग और प्रोफेशनल अवसरों को मैनेज करें।",
+
+    "platformTitle": "CertED प्लेटफ़ॉर्म",
+    "platformSubtitle": "सीखें • जुड़ें • आगे बढ़ें",
+
+    "featureTrainingTitle": "ट्रेनिंग के अवसर",
+    "featureTrainingDescription": "गुणवत्तापूर्ण लर्निंग प्रोग्राम्स का लाभ उठाएं",
+
+    "featureNetworkTitle": "प्रोफेशनल नेटवर्क",
+    "featureNetworkDescription": "ट्रेनर्स और पार्टनर्स से जुड़ें",
+
+    "featureCareerTitle": "करियर के अवसर",
+    "featureCareerDescription": "नए प्रोफेशनल अवसर खोजें",
+
+    "accountLogin": "अकाउंट लॉगिन",
+    "welcomeBack": "वापसी पर स्वागत है!",
+    "signInDescription": "अपने अकाउंट में आगे बढ़ने के लिए लॉग इन करें।",
+
+    "emailLabel": "ईमेल एड्रेस",
+    "emailPlaceholder": "अपना ईमेल एड्रेस दर्ज करें",
+
+    "passwordLabel": "पासवर्ड",
+    "passwordPlaceholder": "अपना पासवर्ड दर्ज करें",
+
+    "showPassword": "पासवर्ड दिखाएं",
+    "hidePassword": "पासवर्ड छुपाएं",
+
+    "securityMessage": "आपकी लॉगिन जानकारी सुरक्षित रूप से संरक्षित है।",
+
+    "loggingIn": "लॉग इन हो रहा है...",
+    "loginButton": "अकाउंट में लॉग इन करें",
+
+    "noAccount": "क्या आपका अकाउंट नहीं है?",
+    "registerNow": "अभी रजिस्टर करें",
+
+    "secureAccess": "सुरक्षित एक्सेस",
+
+    "validation": "कृपया ईमेल और पासवर्ड दर्ज करें",
+    "success": "लॉगिन सफल रहा",
+    "invalidCredentials": "ईमेल या पासवर्ड गलत है",
+    "serverError": "सर्वर रिस्पॉन्स नहीं कर रहा है। कृपया Spring Boot सर्वर चेक करें।",
+    "roleNotConfigured": "यूज़र रोल कॉन्फ़िगर नहीं है: {{role}}"
+  }
+}

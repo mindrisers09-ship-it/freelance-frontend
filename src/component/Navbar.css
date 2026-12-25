@@ -1,0 +1,4586 @@
+/* Colors updated to WorkDo palette: Navy #0B2D6B · Royal Blue #1E63E9 · Purple #7315C7 · Orange #FF8A00 · Deep Orange #FF5A00 · White #FFFFFF */
+/* =========================================================
+   CERTED NAVBAR CSS
+   PART 1/5
+   Brand Colors (WorkDo):
+   Dark Navy Blue : #0B2D6B
+   Royal Blue     : #1E63E9
+   Purple         : #7315C7
+   Orange         : #FF8A00
+   Deep Orange    : #FF5A00
+   White          : #FFFFFF
+========================================================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap");
+
+
+/* =========================================================
+   GLOBAL NAVBAR RESET
+========================================================= */
+
+.certed-navbar,
+.certed-navbar * {
+    box-sizing: border-box;
+}
+
+.certed-navbar {
+    width: 100%;
+    height: 72px;
+     position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 9999;
+
+    background: rgba(255, 255, 255, 0.97);
+
+    border-bottom: 1px solid rgba(11, 45, 107, 0.10);
+
+    box-shadow:
+        0 4px 18px rgba(11, 45, 107, 0.06),
+        0 1px 4px rgba(11, 45, 107, 0.03);
+
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    font-family: "Inter", sans-serif;
+
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+
+/* =========================================================
+   NAVBAR CONTAINER
+========================================================= */
+/* =========================================
+   CERTED COMPANY LOGO
+========================================= */
+
+
+.navbar-container {
+    width: 100%;
+    max-width: 1500px;
+    height: 72px;
+
+    margin: 0 auto;
+    padding: 0 24px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 16px;
+}
+
+
+/* =========================================================
+   LOGO AREA
+========================================================= */
+
+
+
+/* =========================================================
+   DESKTOP NAVIGATION
+========================================================= */
+
+.navbar-navigation {
+    flex: 1;
+
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 4px;
+}
+
+
+/* =========================================================
+   NAVIGATION LINK
+========================================================= */
+
+.navbar-link {
+    position: relative;
+
+    height: 42px;
+
+    padding: 0 14px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    color: #393F4C;
+
+    background: transparent;
+
+    border: 0;
+    border-radius: 9px;
+
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+
+    line-height: 1;
+    text-decoration: none;
+
+    white-space: nowrap;
+
+    cursor: pointer;
+
+    transition:
+        color 0.25s ease,
+        background 0.25s ease,
+        transform 0.25s ease;
+}
+
+
+/* =========================================================
+   NAV LINK HOVER
+========================================================= */
+
+.navbar-link:hover {
+    color: #0B2D6B;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(11, 45, 107, 0.07),
+            rgba(30, 99, 233, 0.09)
+        );
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   ACTIVE NAV LINK
+========================================================= */
+
+.navbar-link.active {
+    color: #0B2D6B;
+
+    font-weight: 700;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(11, 45, 107, 0.08),
+            rgba(30, 99, 233, 0.10)
+        );
+}
+
+
+/* =========================================================
+   ACTIVE UNDERLINE
+========================================================= */
+
+.navbar-link.active::after {
+    content: "";
+
+    position: absolute;
+
+    left: 14px;
+    right: 14px;
+    bottom: 2px;
+
+    height: 3px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #1E63E9,
+            #7315C7
+        );
+
+    border-radius: 10px;
+
+    animation: certedActiveLine 0.25s ease;
+}
+
+@keyframes certedActiveLine {
+
+    from {
+        opacity: 0;
+        transform: scaleX(0);
+    }
+
+    to {
+        opacity: 1;
+        transform: scaleX(1);
+    }
+
+}
+
+
+/* =========================================================
+   FIND WORK WRAPPER
+========================================================= */
+
+.find-work-wrapper {
+    position: relative;
+
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+}
+
+
+/* =========================================================
+   FIND WORK BUTTON
+========================================================= */
+
+.find-work-button {
+    font-family: "Inter", sans-serif;
+}
+
+
+/* =========================================================
+   FIND WORK SELECTED
+========================================================= */
+
+.find-work-button.selected {
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1E63E9 0%,
+            #7315C7 100%
+        );
+
+    box-shadow:
+        0 5px 15px rgba(11, 45, 107, 0.20);
+}
+
+.find-work-button.selected:hover {
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1E63E9 0%,
+            #7315C7 100%
+        );
+}
+
+.find-work-button svg {
+    flex-shrink: 0;
+
+    transition:
+        transform 0.3s ease,
+        color 0.25s ease;
+}
+
+
+/* =========================================================
+   CHEVRON
+========================================================= */
+
+.chevron-up {
+    transform: rotate(180deg);
+}
+
+
+/* =========================================================
+   FREELANCE NAV LINK
+========================================================= */
+
+.freelance-nav-link {
+    gap: 7px;
+}
+
+.freelance-nav-link svg {
+    flex-shrink: 0;
+
+    transition:
+        transform 0.25s ease,
+        color 0.25s ease;
+}
+
+.freelance-nav-link:hover svg {
+    transform: translateY(-1px);
+}
+
+.freelance-nav-link.active svg {
+    color: #0B2D6B;
+}
+
+
+/* =========================================================
+   NAVBAR RIGHT SECTION
+========================================================= */
+
+.navbar-right {
+    width: auto;
+    min-width: 210px;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 8px;
+
+    flex-shrink: 0;
+}
+
+
+/* =========================================================
+   LOGIN LINK
+========================================================= */
+
+.login-link {
+    height: 40px;
+
+    padding: 0 13px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #393F4C;
+
+    background: transparent;
+
+    border: 0;
+    border-radius: 9px;
+
+    font-family: "Inter", sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    white-space: nowrap;
+
+    transition:
+        color 0.25s ease,
+        background 0.25s ease,
+        transform 0.25s ease;
+}
+
+.login-link:hover {
+    color: #0B2D6B;
+
+    background:
+        rgba(11, 45, 107, 0.07);
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   JOIN TRAINER BUTTON
+========================================================= */
+
+.join-trainer-button {
+    position: relative;
+
+    height: 40px;
+
+    padding: 0 16px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1E63E9 0%,
+            #4A3FD8 55%,
+            #7315C7 100%
+        );
+
+    border: 1px solid #1E63E9;
+
+    border-radius: 9px;
+
+    font-family: "Inter", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+
+    text-decoration: none;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 5px 14px rgba(11, 45, 107, 0.23);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        filter 0.25s ease;
+}
+
+
+/* =========================================================
+   JOIN BUTTON SHINE
+========================================================= */
+
+.join-trainer-button::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    left: -120%;
+
+    width: 80%;
+    height: 100%;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(255, 255, 255, 0.30),
+            transparent
+        );
+
+    transform: skewX(-20deg);
+
+    transition: left 0.55s ease;
+}
+
+.join-trainer-button:hover::before {
+    left: 140%;
+}
+
+
+/* =========================================================
+   JOIN BUTTON HOVER
+========================================================= */
+
+.join-trainer-button:hover {
+    transform: translateY(-2px);
+
+    filter: brightness(1.04);
+
+    box-shadow:
+        0 8px 22px rgba(11, 45, 107, 0.30);
+}
+
+.join-trainer-button svg {
+    flex-shrink: 0;
+
+    transition:
+        transform 0.25s ease;
+}
+
+.join-trainer-button:hover svg {
+    transform: scale(1.1);
+}
+
+
+/* =========================================================
+   ACCENT DOT
+========================================================= */
+
+.join-trainer-button::after {
+    content: "";
+
+    position: absolute;
+
+    width: 5px;
+    height: 5px;
+
+    right: 8px;
+    top: 7px;
+
+    background: #FF8A00;
+
+    border-radius: 50%;
+
+    opacity: 0.9;
+}
+
+
+/* =========================================================
+   TABLET — 1250px
+========================================================= */
+
+@media (max-width: 1250px) {
+
+    .navbar-container {
+        padding: 0 22px;
+
+        gap: 15px;
+    }
+
+    .certed-logo-area {
+        width: 165px;
+        min-width: 165px;
+    }
+
+    .certed-logo-image {
+        height: 44px;
+
+        max-width: 160px;
+    }
+
+    .navbar-link {
+        padding: 0 10px;
+
+        font-size: 12px;
+    }
+
+    .navbar-right {
+        min-width: 185px;
+    }
+
+    .join-trainer-button {
+        padding: 0 13px;
+    }
+}
+
+
+
+/* =========================================================
+   CERTED NAVBAR CSS
+   PART 2/5
+   FIND WORK DROPDOWN
+   NOTIFICATIONS
+   PROFILE
+========================================================= */
+
+
+/* =========================================================
+   FIND WORK DROPDOWN
+========================================================= */
+
+.find-work-dropdown {
+    position: absolute;
+
+    top: calc(100% + 9px);
+    left: 50%;
+
+    width: 285px;
+
+    transform: translateX(-50%);
+
+    padding: 10px;
+
+    background: rgba(255, 255, 255, 0.99);
+
+    border: 1px solid rgba(11, 45, 107, 0.11);
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 18px 45px rgba(11, 45, 107, 0.16),
+        0 4px 12px rgba(0, 0, 0, 0.06);
+
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    animation: certedDropdownIn 0.22s ease forwards;
+
+    transform-origin: top center;
+}
+
+@keyframes certedDropdownIn {
+
+    from {
+        opacity: 0;
+        transform:
+            translateX(-50%)
+            translateY(-8px)
+            scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform:
+            translateX(-50%)
+            translateY(0)
+            scale(1);
+    }
+
+}
+
+
+/* =========================================================
+   DROPDOWN TOP
+========================================================= */
+
+.dropdown-top {
+    padding: 10px 11px 9px;
+
+    margin-bottom: 5px;
+
+    border-bottom: 1px solid rgba(11, 45, 107, 0.08);
+}
+
+.dropdown-top strong {
+    display: block;
+
+    color: #262C37;
+
+    font-family: "Manrope", sans-serif;
+    font-size: 13px;
+    font-weight: 800;
+
+    line-height: 1.3;
+}
+
+.dropdown-top span {
+    display: block;
+
+    margin-top: 3px;
+
+    color: #838A97;
+
+    font-size: 10px;
+    font-weight: 500;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   DROPDOWN ITEMS
+========================================================= */
+
+.dropdown-items {
+    display: flex;
+    flex-direction: column;
+
+    gap: 4px;
+}
+
+
+/* =========================================================
+   WORK OPTION
+========================================================= */
+
+.work-option {
+    width: 100%;
+
+    min-height: 68px;
+
+    padding: 10px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 11px;
+
+    background: transparent;
+
+    border: 1px solid transparent;
+    border-radius: 11px;
+
+    color: #2D3340;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition:
+        background 0.22s ease,
+        border-color 0.22s ease,
+        transform 0.22s ease,
+        box-shadow 0.22s ease;
+}
+
+.work-option:hover {
+    background:
+        linear-gradient(
+            135deg,
+            rgba(11, 45, 107, 0.07),
+            rgba(30, 99, 233, 0.09)
+        );
+
+    border-color: rgba(11, 45, 107, 0.10);
+
+    transform: translateX(3px);
+
+    box-shadow:
+        0 5px 14px rgba(11, 45, 107, 0.07);
+}
+
+
+/* =========================================================
+   WORK OPTION ICON
+========================================================= */
+
+.work-option-icon {
+    width: 42px;
+    min-width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 11px;
+
+    color: #0B2D6B;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(11, 45, 107, 0.10),
+            rgba(30, 99, 233, 0.13)
+        );
+
+    border: 1px solid rgba(11, 45, 107, 0.08);
+
+    transition:
+        transform 0.22s ease,
+        background 0.22s ease;
+}
+
+.work-option:hover .work-option-icon {
+    transform: scale(1.06);
+
+    background:
+        linear-gradient(
+            135deg,
+            #1E63E9,
+            #7315C7
+        );
+
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   JOBS ICON
+========================================================= */
+
+.jobs-icon {
+    color: #0B2D6B;
+}
+
+
+/* =========================================================
+   FREELANCE ICON
+========================================================= */
+
+.freelance-icon {
+    color: #1E63E9;
+}
+
+
+/* =========================================================
+   WORK OPTION CONTENT
+========================================================= */
+
+.work-option-content {
+    min-width: 0;
+
+    flex: 1;
+}
+
+.work-option-content strong {
+    display: block;
+
+    color: #2A2F3A;
+
+    font-family: "Manrope", sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+
+    line-height: 1.35;
+}
+
+.work-option-content span {
+    display: block;
+
+    margin-top: 4px;
+
+    color: #828996;
+
+    font-size: 10px;
+    font-weight: 500;
+
+    line-height: 1.45;
+}
+
+
+/* =========================================================
+   WORK OPTION ARROW
+========================================================= */
+
+.work-option-arrow {
+    color: #A2A8B4;
+
+    flex-shrink: 0;
+
+    transition:
+        color 0.22s ease,
+        transform 0.22s ease;
+}
+
+.work-option:hover .work-option-arrow {
+    color: #0B2D6B;
+
+    transform: translateX(3px);
+}
+
+
+/* =========================================================
+   NOTIFICATION BUTTON
+========================================================= */
+
+.notification-button {
+    position: relative;
+
+    width: 40px;
+    min-width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #4C5360;
+
+    background: #ffffff;
+
+    border: 1px solid rgba(11, 45, 107, 0.10);
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition:
+        color 0.22s ease,
+        background 0.22s ease,
+        border-color 0.22s ease,
+        transform 0.22s ease,
+        box-shadow 0.22s ease;
+}
+
+.notification-button:hover {
+    color: #0B2D6B;
+
+    background:
+        rgba(11, 45, 107, 0.055);
+
+    border-color:
+        rgba(11, 45, 107, 0.18);
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 6px 16px rgba(11, 45, 107, 0.10);
+}
+
+.notification-button:active {
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   NOTIFICATION BADGE
+========================================================= */
+
+.notification-badge {
+    position: absolute;
+
+    top: -4px;
+    right: -4px;
+
+    min-width: 17px;
+    height: 17px;
+
+    padding: 0 4px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            135deg,
+            #FF8A00,
+            #FF5A00
+        );
+
+    border: 2px solid #ffffff;
+
+    border-radius: 50%;
+
+    font-family: "Inter", sans-serif;
+    font-size: 8px;
+    font-weight: 800;
+
+    line-height: 1;
+
+    box-shadow:
+        0 3px 8px rgba(255, 90, 0, 0.3);
+
+    animation: certedNotificationPulse 2s infinite;
+}
+
+@keyframes certedNotificationPulse {
+
+    0%,
+    100% {
+        box-shadow:
+            0 0 0 0 rgba(255, 90, 0, 0.35);
+    }
+
+    50% {
+        box-shadow:
+            0 0 0 5px rgba(255, 90, 0, 0);
+    }
+
+}
+
+
+/* =========================================================
+   PROFILE WRAPPER
+========================================================= */
+
+.profile-wrapper {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+}
+
+
+/* =========================================================
+   PROFILE BUTTON
+========================================================= */
+
+.profile-button {
+    height: 44px;
+
+    padding: 3px 8px 3px 4px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 8px;
+
+    background: #ffffff;
+
+    border: 1px solid rgba(11, 45, 107, 0.10);
+
+    border-radius: 11px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.22s ease,
+        border-color 0.22s ease,
+        box-shadow 0.22s ease,
+        transform 0.22s ease;
+}
+
+.profile-button:hover {
+    background:
+        rgba(11, 45, 107, 0.035);
+
+    border-color:
+        rgba(11, 45, 107, 0.18);
+
+    box-shadow:
+        0 6px 16px rgba(11, 45, 107, 0.08);
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   PROFILE AVATAR
+========================================================= */
+
+.profile-avatar {
+    width: 34px;
+    min-width: 34px;
+    height: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1E63E9,
+            #7315C7
+        );
+
+    border-radius: 9px;
+
+    font-family: "Manrope", sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+
+    box-shadow:
+        0 3px 8px rgba(11, 45, 107, 0.18);
+}
+
+.profile-avatar img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+}
+
+
+/* =========================================================
+   LARGE PROFILE AVATAR
+========================================================= */
+
+.profile-avatar-large {
+    width: 50px;
+    min-width: 50px;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1E63E9,
+            #7315C7
+        );
+
+    border-radius: 13px;
+
+    font-family: "Manrope", sans-serif;
+    font-size: 17px;
+    font-weight: 800;
+
+    box-shadow:
+        0 7px 18px rgba(11, 45, 107, 0.20);
+}
+
+.profile-avatar-large img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+/* =========================================================
+   PROFILE DETAILS
+========================================================= */
+
+.profile-details {
+    max-width: 115px;
+
+    display: flex;
+    flex-direction: column;
+
+    text-align: left;
+
+    overflow: hidden;
+}
+
+.profile-details strong {
+    display: block;
+
+    overflow: hidden;
+
+    color: #2A2F39;
+
+    font-family: "Manrope", sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+
+    line-height: 1.3;
+
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.profile-details span {
+    display: block;
+
+    margin-top: 2px;
+
+    overflow: hidden;
+
+    color: #898E98;
+
+    font-size: 9px;
+    font-weight: 500;
+
+    line-height: 1.3;
+
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   PROFILE DROPDOWN
+========================================================= */
+
+.profile-dropdown {
+    position: absolute;
+
+    top: calc(100% + 9px);
+    right: 0;
+
+    width: 270px;
+
+    padding: 10px;
+
+    background: rgba(255, 255, 255, 0.99);
+
+    border: 1px solid rgba(11, 45, 107, 0.11);
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 18px 45px rgba(11, 45, 107, 0.16),
+        0 5px 14px rgba(0, 0, 0, 0.06);
+
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    animation: certedProfileIn 0.22s ease forwards;
+
+    transform-origin: top right;
+
+    overflow: hidden;
+}
+
+@keyframes certedProfileIn {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(-7px)
+            scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+    }
+
+}
+
+
+/* =========================================================
+   PROFILE SUMMARY
+========================================================= */
+
+.profile-summary {
+    padding: 10px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 11px;
+
+    border-radius: 12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(11, 45, 107, 0.055),
+            rgba(30, 99, 233, 0.07)
+        );
+}
+
+.profile-summary-text {
+    min-width: 0;
+
+    flex: 1;
+}
+
+.profile-summary-text strong {
+    display: block;
+
+    overflow: hidden;
+
+    color: #272C36;
+
+    font-family: "Manrope", sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+
+    line-height: 1.4;
+
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.profile-summary-text span {
+    display: block;
+
+    margin-top: 3px;
+
+    overflow: hidden;
+
+    color: #7F8693;
+
+    font-size: 10px;
+    font-weight: 500;
+
+    line-height: 1.4;
+
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   MENU DIVIDER
+========================================================= */
+
+.menu-divider {
+    width: 100%;
+    height: 1px;
+
+    margin: 8px 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(11, 45, 107, 0.10),
+            transparent
+        );
+}
+
+
+/* =========================================================
+   PROFILE DROPDOWN BUTTONS
+========================================================= */
+
+.profile-dropdown > button {
+    width: 100%;
+
+    min-height: 40px;
+
+    padding: 0 10px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    color: #434852;
+
+    background: transparent;
+
+    border: 1px solid transparent;
+
+    border-radius: 9px;
+
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition:
+        color 0.2s ease,
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.profile-dropdown > button:hover {
+    color: #0B2D6B;
+
+    background:
+        rgba(11, 45, 107, 0.065);
+
+    border-color:
+        rgba(11, 45, 107, 0.07);
+
+    transform: translateX(2px);
+}
+
+.profile-dropdown > button svg {
+    width: 16px;
+    height: 16px;
+
+    flex-shrink: 0;
+
+    color: #6B7280;
+}
+
+.profile-dropdown > button:hover svg {
+    color: #0B2D6B;
+}
+
+
+/* =========================================================
+   LOGOUT BUTTON
+========================================================= */
+
+.profile-dropdown .logout-button {
+    color: #b0444f;
+}
+
+.profile-dropdown .logout-button:hover {
+    color: #a52e3b;
+
+    background:
+        rgba(176, 68, 79, 0.065);
+
+    border-color:
+        rgba(176, 68, 79, 0.08);
+}
+
+.profile-dropdown .logout-button svg {
+    color: #b0444f;
+}
+
+.profile-dropdown .logout-button:hover svg {
+    color: #a52e3b;
+}
+
+
+/* =========================================================
+   DESKTOP FOCUS STATES
+========================================================= */
+
+.navbar-link:focus-visible,
+.find-work-button:focus-visible,
+.work-option:focus-visible,
+.login-link:focus-visible,
+.join-trainer-button:focus-visible,
+.notification-button:focus-visible,
+.profile-button:focus-visible {
+    outline: 2px solid #1E63E9;
+
+    outline-offset: 2px;
+}
+
+
+/* =========================================================
+   DROPDOWN SAFETY
+========================================================= */
+
+.find-work-dropdown,
+.profile-dropdown {
+    max-height: calc(100vh - 90px);
+
+    overflow-y: auto;
+
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.find-work-dropdown::-webkit-scrollbar,
+.profile-dropdown::-webkit-scrollbar {
+    display: none;
+}
+
+/* =========================================================
+   CERTED NAVBAR CSS
+   PART 3/5
+   TABLET + MOBILE RESPONSIVE
+========================================================= */
+
+
+/* =========================================================
+   TABLET — 1050px
+========================================================= */
+
+@media (max-width: 1050px) {
+
+    .certed-navbar {
+        height: 68px;
+    }
+
+    .navbar-container {
+        min-height: 68px;
+
+        padding-left: 24px;
+        padding-right: 24px;
+
+        gap: 18px;
+    }
+
+
+    /* -----------------------------------------------------
+       LOGO
+    ----------------------------------------------------- */
+
+    .certed-logo-area {
+        flex-shrink: 0;
+    }
+
+    .certed-logo-image {
+        max-width: 125px;
+        max-height: 38px;
+    }
+
+
+    /* -----------------------------------------------------
+       MAIN NAVIGATION
+    ----------------------------------------------------- */
+
+    .navbar-navigation {
+        gap: 3px;
+    }
+
+    .navbar-link,
+    .find-work-button,
+    .freelance-nav-link {
+        padding-left: 9px;
+        padding-right: 9px;
+
+        font-size: 11px;
+    }
+
+
+    /* -----------------------------------------------------
+       RIGHT SIDE
+    ----------------------------------------------------- */
+
+    .navbar-right {
+        gap: 7px;
+    }
+
+    .login-link {
+        padding-left: 10px;
+        padding-right: 10px;
+
+        font-size: 11px;
+    }
+
+    .join-trainer-button {
+        height: 38px;
+
+        padding-left: 13px;
+        padding-right: 13px;
+
+        font-size: 10px;
+    }
+
+    .join-trainer-button::before {
+        width: 5px;
+        height: 5px;
+    }
+
+
+    /* -----------------------------------------------------
+       PROFILE
+    ----------------------------------------------------- */
+
+    .profile-details {
+        max-width: 85px;
+    }
+
+    .profile-button {
+        gap: 6px;
+
+        padding-right: 6px;
+    }
+
+    .profile-avatar {
+        width: 32px;
+        min-width: 32px;
+        height: 32px;
+    }
+
+
+    /* -----------------------------------------------------
+       NOTIFICATION
+    ----------------------------------------------------- */
+
+    .notification-button {
+        width: 38px;
+        min-width: 38px;
+        height: 38px;
+    }
+
+
+    /* -----------------------------------------------------
+       FIND WORK DROPDOWN
+    ----------------------------------------------------- */
+
+    .find-work-dropdown {
+        width: 270px;
+    }
+
+}
+
+
+/* =========================================================
+   TABLET / SMALL LAPTOP — 900px
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .certed-navbar {
+        height: 66px;
+    }
+
+    .navbar-container {
+        min-height: 66px;
+
+        padding-left: 20px;
+        padding-right: 20px;
+
+        gap: 12px;
+    }
+
+
+    /* -----------------------------------------------------
+       LOGO
+    ----------------------------------------------------- */
+
+    .certed-logo-image {
+        max-width: 112px;
+        max-height: 34px;
+    }
+
+
+    /* -----------------------------------------------------
+       NAVIGATION
+    ----------------------------------------------------- */
+
+    .navbar-navigation {
+        gap: 0;
+    }
+
+    .navbar-link,
+    .find-work-button,
+    .freelance-nav-link {
+        padding-left: 7px;
+        padding-right: 7px;
+
+        font-size: 10px;
+    }
+
+    .find-work-button svg {
+        width: 13px;
+        height: 13px;
+    }
+
+
+    /* -----------------------------------------------------
+       LOGIN
+    ----------------------------------------------------- */
+
+    .login-link {
+        padding-left: 7px;
+        padding-right: 7px;
+
+        font-size: 10px;
+    }
+
+
+    /* -----------------------------------------------------
+       JOIN BUTTON
+    ----------------------------------------------------- */
+
+    .join-trainer-button {
+        height: 36px;
+
+        padding-left: 10px;
+        padding-right: 10px;
+
+        font-size: 9px;
+
+        border-radius: 8px;
+    }
+
+
+    /* -----------------------------------------------------
+       PROFILE
+    ----------------------------------------------------- */
+
+    .profile-details {
+        display: none;
+    }
+
+    .profile-button {
+        width: 38px;
+        height: 38px;
+
+        padding: 2px;
+
+        justify-content: center;
+
+        border-radius: 9px;
+    }
+
+    .profile-avatar {
+        width: 32px;
+        min-width: 32px;
+        height: 32px;
+    }
+
+
+    /* -----------------------------------------------------
+       NOTIFICATION
+    ----------------------------------------------------- */
+
+    .notification-button {
+        width: 36px;
+        min-width: 36px;
+        height: 36px;
+
+        border-radius: 9px;
+    }
+
+
+    /* -----------------------------------------------------
+       PROFILE DROPDOWN
+    ----------------------------------------------------- */
+
+    .profile-dropdown {
+        width: 260px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE NAVBAR — 760px
+========================================================= */
+
+@media (max-width: 760px) {
+
+    .certed-navbar {
+        position: fixed;
+
+        top: 0;
+
+        height: 64px;
+
+        z-index: 9999;
+    }
+
+    .navbar-container {
+        width: 100%;
+
+        min-height: 64px;
+
+        padding-left: 16px;
+        padding-right: 16px;
+
+        gap: 10px;
+    }
+
+
+    /* -----------------------------------------------------
+       LOGO
+    ----------------------------------------------------- */
+
+    .certed-logo-image {
+        max-width: 112px;
+        max-height: 35px;
+    }
+
+
+    /* -----------------------------------------------------
+       HIDE DESKTOP NAVIGATION
+       
+       Mobile menu will be enabled in PART 4.
+    ----------------------------------------------------- */
+
+    .navbar-navigation {
+        display: none;
+    }
+
+
+    /* -----------------------------------------------------
+       RIGHT SIDE
+    ----------------------------------------------------- */
+
+    .navbar-right {
+        margin-left: auto;
+
+        gap: 7px;
+    }
+
+
+    /* -----------------------------------------------------
+       LOGIN
+    ----------------------------------------------------- */
+
+    .login-link {
+        display: none;
+    }
+
+
+    /* -----------------------------------------------------
+       JOIN TRAINER
+    ----------------------------------------------------- */
+
+    .join-trainer-button {
+        height: 37px;
+
+        padding:
+            0 12px;
+
+        border-radius: 9px;
+
+        font-size: 9px;
+
+        letter-spacing: 0.3px;
+    }
+
+
+    /* -----------------------------------------------------
+       NOTIFICATION
+    ----------------------------------------------------- */
+
+    .notification-button {
+        width: 37px;
+        min-width: 37px;
+        height: 37px;
+
+        border-radius: 9px;
+    }
+
+
+    /* -----------------------------------------------------
+       PROFILE
+    ----------------------------------------------------- */
+
+    .profile-button {
+        width: 37px;
+        height: 37px;
+
+        padding: 2px;
+    }
+
+    .profile-avatar {
+        width: 31px;
+        min-width: 31px;
+        height: 31px;
+
+        border-radius: 8px;
+
+        font-size: 10px;
+    }
+
+
+    /* -----------------------------------------------------
+       PROFILE DROPDOWN
+    ----------------------------------------------------- */
+
+    .profile-dropdown {
+        top: calc(100% + 8px);
+        right: -2px;
+
+        width: 250px;
+
+        border-radius: 14px;
+    }
+
+
+    /* -----------------------------------------------------
+       FIND WORK DROPDOWN
+       
+       Keep it usable if opened programmatically.
+    ----------------------------------------------------- */
+
+    .find-work-dropdown {
+        position: fixed;
+
+        top: 64px;
+        left: 16px;
+        right: 16px;
+
+        width: auto;
+
+        max-width: none;
+
+        transform: none;
+
+        border-radius: 14px;
+
+        animation:
+            certedMobileDropdownIn 0.22s ease forwards;
+    }
+
+    @keyframes certedMobileDropdownIn {
+
+        from {
+            opacity: 0;
+            transform: translateY(-8px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE — 600px
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .certed-navbar {
+        height: 62px;
+    }
+
+    .navbar-container {
+        min-height: 62px;
+
+        padding-left: 13px;
+        padding-right: 13px;
+
+        gap: 7px;
+    }
+
+
+    /* -----------------------------------------------------
+       LOGO
+    ----------------------------------------------------- */
+
+    .certed-logo-image {
+        max-width: 105px;
+        max-height: 33px;
+    }
+
+
+    /* -----------------------------------------------------
+       RIGHT SIDE
+    ----------------------------------------------------- */
+
+    .navbar-right {
+        gap: 5px;
+    }
+
+
+    /* -----------------------------------------------------
+       JOIN TRAINER
+    ----------------------------------------------------- */
+
+    .join-trainer-button {
+        height: 35px;
+
+        padding:
+            0 9px;
+
+        font-size: 8px;
+
+        border-radius: 8px;
+    }
+
+    .join-trainer-button::before {
+        width: 4px;
+        height: 4px;
+
+        margin-right: 5px;
+    }
+
+
+    /* -----------------------------------------------------
+       NOTIFICATION
+    ----------------------------------------------------- */
+
+    .notification-button {
+        width: 35px;
+        min-width: 35px;
+        height: 35px;
+
+        border-radius: 8px;
+    }
+
+    .notification-button svg {
+        width: 16px;
+        height: 16px;
+    }
+
+
+    /* -----------------------------------------------------
+       PROFILE
+    ----------------------------------------------------- */
+
+    .profile-button {
+        width: 35px;
+        height: 35px;
+
+        border-radius: 8px;
+    }
+
+    .profile-avatar {
+        width: 29px;
+        min-width: 29px;
+        height: 29px;
+    }
+
+
+    /* -----------------------------------------------------
+       PROFILE DROPDOWN
+    ----------------------------------------------------- */
+
+    .profile-dropdown {
+        width: min(250px, calc(100vw - 26px));
+
+        right: 0;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE — 480px
+========================================================= */
+
+@media (max-width: 480px) {
+
+    .certed-navbar {
+        height: 60px;
+    }
+
+    .navbar-container {
+        min-height: 60px;
+
+        padding-left: 11px;
+        padding-right: 11px;
+
+        gap: 5px;
+    }
+
+
+    /* -----------------------------------------------------
+       LOGO
+    ----------------------------------------------------- */
+
+    .certed-logo-image {
+        max-width: 95px;
+        max-height: 30px;
+    }
+
+
+    /* -----------------------------------------------------
+       RIGHT SIDE
+    ----------------------------------------------------- */
+
+    .navbar-right {
+        gap: 4px;
+    }
+
+
+    /* -----------------------------------------------------
+       JOIN BUTTON
+       
+       Smaller but still visible.
+    ----------------------------------------------------- */
+
+    .join-trainer-button {
+        height: 33px;
+
+        padding:
+            0 8px;
+
+        font-size: 7.5px;
+
+        letter-spacing: 0.15px;
+    }
+
+    .join-trainer-button::before {
+        display: none;
+    }
+
+
+    /* -----------------------------------------------------
+       NOTIFICATION
+    ----------------------------------------------------- */
+
+    .notification-button {
+        width: 33px;
+        min-width: 33px;
+        height: 33px;
+    }
+
+    .notification-button svg {
+        width: 15px;
+        height: 15px;
+    }
+
+    .notification-badge {
+        min-width: 15px;
+        height: 15px;
+
+        padding:
+            0 3px;
+
+        font-size: 7px;
+
+        border-width: 1.5px;
+    }
+
+
+    /* -----------------------------------------------------
+       PROFILE
+    ----------------------------------------------------- */
+
+    .profile-button {
+        width: 33px;
+        height: 33px;
+
+        border-radius: 7px;
+    }
+
+    .profile-avatar {
+        width: 27px;
+        min-width: 27px;
+        height: 27px;
+
+        border-radius: 7px;
+
+        font-size: 9px;
+    }
+
+
+    /* -----------------------------------------------------
+       PROFILE DROPDOWN
+    ----------------------------------------------------- */
+
+    .profile-dropdown {
+        top: calc(100% + 7px);
+        right: -2px;
+
+        width: calc(100vw - 22px);
+
+        max-width: 270px;
+
+        padding: 8px;
+
+        border-radius: 13px;
+    }
+
+}
+
+
+/* =========================================================
+   EXTRA SMALL MOBILE — 380px
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .navbar-container {
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+
+
+    /* -----------------------------------------------------
+       LOGO
+    ----------------------------------------------------- */
+
+    .certed-logo-image {
+        max-width: 88px;
+        max-height: 28px;
+    }
+
+
+    /* -----------------------------------------------------
+       JOIN TRAINER
+    ----------------------------------------------------- */
+
+    .join-trainer-button {
+        height: 32px;
+
+        padding:
+            0 7px;
+
+        font-size: 7px;
+    }
+
+
+    /* -----------------------------------------------------
+       NOTIFICATION
+    ----------------------------------------------------- */
+
+    .notification-button {
+        width: 32px;
+        min-width: 32px;
+        height: 32px;
+    }
+
+
+    /* -----------------------------------------------------
+       PROFILE
+    ----------------------------------------------------- */
+
+    .profile-button {
+        width: 32px;
+        height: 32px;
+    }
+
+    .profile-avatar {
+        width: 26px;
+        min-width: 26px;
+        height: 26px;
+    }
+
+}
+
+
+/* ===== LOGO FIX (keep at end of file) ===== */
+.certed-navbar { height: 80px; }
+.certed-navbar .navbar-container { height: 80px; min-height: 80px; }
+
+.certed-navbar .certed-logo-area {
+    width: auto;
+    min-width: 0;
+    height: 80px;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    background: transparent;
+    border: 0;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.certed-navbar .certed-logo-image {
+    height: 68px;
+    width: auto;
+    max-width: none;
+    max-height: none;
+    object-fit: contain;
+    object-position: left center;
+}
+
+@media (max-width: 1050px) {
+    .certed-navbar .certed-logo-image { height: 62px; }
+}
+
+@media (max-width: 760px) {
+    .certed-navbar { height: 68px; }
+    .certed-navbar .navbar-container { height: 68px; min-height: 68px; }
+    .certed-navbar .certed-logo-area { height: 68px; }
+    .certed-navbar .certed-logo-image { height: 56px; max-width: none; max-height: none; }
+    .mobile-menu { top: 68px; }
+    .find-work-dropdown { top: 68px; }
+}
+
+@media (max-width: 480px) {
+    .certed-navbar .certed-logo-image { height: 52px; max-width: none; max-height: none; }
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE — 340px
+========================================================= */
+
+@media (max-width: 340px) {
+
+    .navbar-container {
+        padding-left: 7px;
+        padding-right: 7px;
+    }
+
+
+    .certed-logo-image {
+        max-width: 82px;
+        max-height: 26px;
+    }
+
+
+    .join-trainer-button {
+        height: 31px;
+
+        padding:
+            0 6px;
+
+        font-size: 6.5px;
+    }
+
+
+    .notification-button {
+        width: 31px;
+        min-width: 31px;
+        height: 31px;
+    }
+
+
+    .profile-button {
+        width: 31px;
+        height: 31px;
+    }
+
+    .profile-avatar {
+        width: 25px;
+        min-width: 25px;
+        height: 25px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE TOUCH OPTIMIZATION
+========================================================= */
+
+@media (hover: none) and (pointer: coarse) {
+
+    .navbar-link,
+    .find-work-button,
+    .freelance-nav-link,
+    .login-link,
+    .join-trainer-button,
+    .notification-button,
+    .profile-button,
+    .work-option,
+    .profile-dropdown > button {
+        -webkit-tap-highlight-color: transparent;
+    }
+
+
+    .notification-button:hover,
+    .profile-button:hover,
+    .work-option:hover {
+        transform: none;
+    }
+
+}
+
+
+/* =========================================================
+   REDUCE TRANSITIONS ON VERY LOW POWER DEVICES
+========================================================= */
+
+@media (max-width: 480px) {
+
+    .navbar-link,
+    .find-work-button,
+    .freelance-nav-link,
+    .login-link,
+    .notification-button,
+    .profile-button {
+        transition:
+            color 0.18s ease,
+            background 0.18s ease,
+            border-color 0.18s ease;
+    }
+
+}
+
+
+
+/* =========================================================
+   CERTED NAVBAR CSS
+   PART 4/5
+   MOBILE HAMBURGER + MOBILE MENU
+========================================================= */
+
+
+/* =========================================================
+   MOBILE MENU BUTTON
+========================================================= */
+
+.mobile-menu-button {
+    display: none;
+
+    width: 38px;
+    min-width: 38px;
+    height: 38px;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #0B2D6B;
+
+    background: #ffffff;
+
+    border: 1px solid rgba(11, 45, 107, 0.12);
+
+    border-radius: 9px;
+
+    cursor: pointer;
+
+    transition:
+        color 0.2s ease,
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.mobile-menu-button:hover {
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1E63E9,
+            #7315C7
+        );
+
+    border-color: transparent;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 6px 15px rgba(11, 45, 107, 0.18);
+}
+
+.mobile-menu-button:active {
+    transform: translateY(0);
+}
+
+.mobile-menu-button svg {
+    width: 19px;
+    height: 19px;
+}
+
+
+/* =========================================================
+   MOBILE MENU OVERLAY
+========================================================= */
+
+.mobile-menu-overlay {
+    display: none;
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 9997;
+
+    background:
+        rgba(11, 45, 107, 0.38);
+
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+
+    animation: mobileOverlayIn 0.2s ease forwards;
+}
+
+@keyframes mobileOverlayIn {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE MENU PANEL
+========================================================= */
+
+.mobile-menu {
+    display: none;
+
+    position: fixed;
+
+    top: 64px;
+    left: 12px;
+    right: 12px;
+
+    z-index: 9998;
+
+    max-height:
+        calc(100vh - 76px);
+
+    padding: 12px;
+
+    overflow-y: auto;
+
+    background:
+        rgba(255, 255, 255, 0.99);
+
+    border:
+        1px solid rgba(11, 45, 107, 0.10);
+
+    border-radius: 17px;
+
+    box-shadow:
+        0 24px 55px rgba(11, 45, 107, 0.20),
+        0 7px 20px rgba(0, 0, 0, 0.07);
+
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+    animation:
+        mobileMenuIn 0.25s ease forwards;
+
+    transform-origin: top center;
+}
+
+.mobile-menu::-webkit-scrollbar {
+    display: none;
+}
+
+@keyframes mobileMenuIn {
+
+    from {
+        opacity: 0;
+
+        transform:
+            translateY(-10px)
+            scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+
+        transform:
+            translateY(0)
+            scale(1);
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE MENU HEADER
+========================================================= */
+
+.mobile-menu-header {
+    padding:
+        8px 8px 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom:
+        1px solid rgba(11, 45, 107, 0.08);
+}
+
+.mobile-menu-brand {
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+}
+
+.mobile-menu-brand-icon {
+    width: 35px;
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1E63E9,
+            #7315C7
+        );
+
+    border-radius: 9px;
+
+    box-shadow:
+        0 5px 12px rgba(11, 45, 107, 0.18);
+}
+
+.mobile-menu-brand-icon svg {
+    width: 18px;
+    height: 18px;
+}
+
+.mobile-menu-brand-text strong {
+    display: block;
+
+    color: #282E3A;
+
+    font-family: "Manrope", sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.mobile-menu-brand-text span {
+    display: block;
+
+    margin-top: 2px;
+
+    color: #888E99;
+
+    font-size: 9px;
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   MOBILE CLOSE BUTTON
+========================================================= */
+
+.mobile-menu-close {
+    width: 34px;
+    height: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #6D7380;
+
+    background: #F5F7FA;
+
+    border:
+        1px solid rgba(11, 45, 107, 0.07);
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition:
+        color 0.2s ease,
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.mobile-menu-close:hover {
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1E63E9,
+            #7315C7
+        );
+
+    transform: rotate(4deg);
+}
+
+.mobile-menu-close svg {
+    width: 17px;
+    height: 17px;
+}
+
+
+/* =========================================================
+   MOBILE NAVIGATION LIST
+========================================================= */
+
+.mobile-navigation {
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+
+    padding:
+        11px 0;
+}
+
+
+/* =========================================================
+   MOBILE NAVIGATION LINK
+========================================================= */
+
+.mobile-nav-link {
+    width: 100%;
+    min-height: 45px;
+
+    padding:
+        0 11px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    color: #454B56;
+
+    background: transparent;
+
+    border:
+        1px solid transparent;
+
+    border-radius: 10px;
+
+    text-decoration: none;
+
+    font-family: "Inter", sans-serif;
+    font-size: 12px;
+    font-weight: 650;
+
+    transition:
+        color 0.2s ease,
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.mobile-nav-link svg {
+    width: 17px;
+    height: 17px;
+
+    flex-shrink: 0;
+
+    color: #6A7281;
+
+    transition:
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.mobile-nav-link:hover {
+    color: #0B2D6B;
+
+    background:
+        rgba(11, 45, 107, 0.06);
+
+    border-color:
+        rgba(11, 45, 107, 0.08);
+
+    transform: translateX(2px);
+}
+
+.mobile-nav-link:hover svg {
+    color: #0B2D6B;
+
+    transform: scale(1.05);
+}
+
+
+/* =========================================================
+   ACTIVE MOBILE LINK
+========================================================= */
+
+.mobile-nav-link.active,
+.mobile-nav-link.selected {
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1E63E9,
+            #7315C7
+        );
+
+    border-color: transparent;
+
+    box-shadow:
+        0 6px 15px rgba(11, 45, 107, 0.16);
+}
+
+.mobile-nav-link.active svg,
+.mobile-nav-link.selected svg {
+    color: #ffffff;
+}
+
+
+/* =========================================================
+   MOBILE FIND WORK SECTION
+========================================================= */
+
+.mobile-find-work {
+    margin-top: 2px;
+
+    padding: 5px;
+
+    background:
+        rgba(11, 45, 107, 0.035);
+
+    border:
+        1px solid rgba(11, 45, 107, 0.07);
+
+    border-radius: 12px;
+}
+
+.mobile-find-work-header {
+    width: 100%;
+
+    min-height: 43px;
+
+    padding:
+        0 7px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    color: #353B47;
+
+    background: transparent;
+
+    border: 0;
+
+    font-family: "Inter", sans-serif;
+    font-size: 12px;
+    font-weight: 750;
+
+    cursor: pointer;
+}
+
+.mobile-find-work-title {
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+}
+
+.mobile-find-work-title svg {
+    width: 17px;
+    height: 17px;
+
+    color: #0B2D6B;
+}
+
+.mobile-find-work-chevron {
+    color: #818792;
+
+    transition:
+        transform 0.22s ease;
+}
+
+.mobile-find-work-header.open
+.mobile-find-work-chevron {
+    transform: rotate(180deg);
+}
+
+
+/* =========================================================
+   MOBILE FIND WORK OPTIONS
+========================================================= */
+
+.mobile-find-work-options {
+    display: flex;
+    flex-direction: column;
+
+    gap: 4px;
+
+    padding:
+        4px 0 5px;
+}
+
+.mobile-work-option {
+    width: 100%;
+
+    min-height: 58px;
+
+    padding:
+        7px 9px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    color: #444A55;
+
+    background: #ffffff;
+
+    border:
+        1px solid rgba(11, 45, 107, 0.06);
+
+    border-radius: 9px;
+
+    text-align: left;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.mobile-work-option:hover {
+    background:
+        rgba(11, 45, 107, 0.05);
+
+    border-color:
+        rgba(11, 45, 107, 0.10);
+
+    transform: translateX(2px);
+
+    box-shadow:
+        0 4px 10px rgba(11, 45, 107, 0.06);
+}
+
+.mobile-work-option-icon {
+    width: 35px;
+    min-width: 35px;
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #0B2D6B;
+
+    background:
+        rgba(11, 45, 107, 0.08);
+
+    border-radius: 8px;
+}
+
+.mobile-work-option-icon svg {
+    width: 16px;
+    height: 16px;
+}
+
+.mobile-work-option-content {
+    flex: 1;
+
+    min-width: 0;
+}
+
+.mobile-work-option-content strong {
+    display: block;
+
+    color: #2D333E;
+
+    font-family: "Manrope", sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+
+    line-height: 1.35;
+}
+
+.mobile-work-option-content span {
+    display: block;
+
+    margin-top: 2px;
+
+    color: #8B909B;
+
+    font-size: 9px;
+    font-weight: 500;
+
+    line-height: 1.35;
+}
+
+.mobile-work-option-arrow {
+    color: #A2A7B0;
+
+    flex-shrink: 0;
+}
+
+
+/* =========================================================
+   MOBILE MENU DIVIDER
+========================================================= */
+
+.mobile-menu-divider {
+    width: 100%;
+    height: 1px;
+
+    margin:
+        5px 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            rgba(11, 45, 107, 0.10),
+            transparent
+        );
+}
+
+
+/* =========================================================
+   MOBILE ACCOUNT AREA
+========================================================= */
+
+.mobile-account-section {
+    padding:
+        8px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(11, 45, 107, 0.045),
+            rgba(30, 99, 233, 0.055)
+        );
+
+    border:
+        1px solid rgba(11, 45, 107, 0.07);
+
+    border-radius: 12px;
+}
+
+.mobile-account-header {
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+}
+
+.mobile-account-avatar {
+    width: 38px;
+    min-width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1E63E9,
+            #7315C7
+        );
+
+    border-radius: 9px;
+
+    font-family: "Manrope", sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.mobile-account-avatar img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.mobile-account-info {
+    min-width: 0;
+
+    flex: 1;
+}
+
+.mobile-account-info strong {
+    display: block;
+
+    overflow: hidden;
+
+    color: #292F3A;
+
+    font-family: "Manrope", sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.mobile-account-info span {
+    display: block;
+
+    margin-top: 2px;
+
+    overflow: hidden;
+
+    color: #828894;
+
+    font-size: 9px;
+    font-weight: 500;
+
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   MOBILE ACCOUNT ACTIONS
+========================================================= */
+
+.mobile-account-actions {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 5px;
+
+    margin-top: 8px;
+}
+
+.mobile-account-action {
+    min-height: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 6px;
+
+    color: #4C525E;
+
+    background: #ffffff;
+
+    border:
+        1px solid rgba(11, 45, 107, 0.08);
+
+    border-radius: 8px;
+
+    font-size: 9px;
+    font-weight: 650;
+
+    cursor: pointer;
+
+    transition:
+        color 0.2s ease,
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.mobile-account-action:hover {
+    color: #0B2D6B;
+
+    background:
+        rgba(11, 45, 107, 0.055);
+
+    border-color:
+        rgba(11, 45, 107, 0.12);
+
+    transform: translateY(-1px);
+}
+
+.mobile-account-action svg {
+    width: 14px;
+    height: 14px;
+}
+
+
+/* =========================================================
+   MOBILE LOGOUT
+========================================================= */
+
+.mobile-logout-button {
+    width: 100%;
+
+    min-height: 40px;
+
+    margin-top: 5px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    color: #b0444f;
+
+    background:
+        rgba(176, 68, 79, 0.045);
+
+    border:
+        1px solid rgba(176, 68, 79, 0.08);
+
+    border-radius: 9px;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+        color 0.2s ease,
+        background 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.mobile-logout-button:hover {
+    color: #a22f3d;
+
+    background:
+        rgba(176, 68, 79, 0.085);
+
+    border-color:
+        rgba(176, 68, 79, 0.15);
+}
+
+.mobile-logout-button svg {
+    width: 15px;
+    height: 15px;
+}
+
+
+/* =========================================================
+   MOBILE CTA AREA
+========================================================= */
+
+.mobile-cta-area {
+    display: flex;
+    flex-direction: column;
+
+    gap: 7px;
+
+    padding:
+        10px 0 2px;
+}
+
+.mobile-join-trainer {
+    width: 100%;
+
+    min-height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1E63E9 0%,
+            #7315C7 100%
+        );
+
+    border: 0;
+
+    border-radius: 10px;
+
+    font-family: "Manrope", sans-serif;
+    font-size: 11px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 7px 18px rgba(11, 45, 107, 0.17);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.mobile-join-trainer:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 10px 24px rgba(11, 45, 107, 0.23);
+}
+
+.mobile-join-trainer:active {
+    transform: translateY(0);
+}
+
+.mobile-join-trainer svg {
+    width: 16px;
+    height: 16px;
+}
+
+
+/* =========================================================
+   MOBILE MENU — SHOW
+========================================================= */
+
+@media (max-width: 760px) {
+
+    .mobile-menu-button {
+        display: flex;
+    }
+
+    .mobile-menu {
+        display: block;
+    }
+
+    .mobile-menu-overlay {
+        display: block;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE — 600px
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .mobile-menu {
+        top: 62px;
+
+        left: 9px;
+        right: 9px;
+
+        max-height:
+            calc(100vh - 71px);
+
+        padding: 10px;
+
+        border-radius: 15px;
+    }
+
+    .mobile-menu-header {
+        padding:
+            7px 7px 10px;
+    }
+
+    .mobile-menu-brand-icon {
+        width: 33px;
+        height: 33px;
+    }
+
+    .mobile-menu-brand-text strong {
+        font-size: 11px;
+    }
+
+    .mobile-nav-link {
+        min-height: 43px;
+
+        font-size: 11px;
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE — 480px
+========================================================= */
+
+@media (max-width: 480px) {
+
+    .mobile-menu-button {
+        width: 33px;
+        min-width: 33px;
+        height: 33px;
+
+        border-radius: 8px;
+    }
+
+    .mobile-menu-button svg {
+        width: 17px;
+        height: 17px;
+    }
+
+    .mobile-menu {
+        top: 60px;
+
+        left: 7px;
+        right: 7px;
+
+        max-height:
+            calc(100vh - 67px);
+
+        padding: 8px;
+
+        border-radius: 14px;
+    }
+
+    .mobile-menu-brand-icon {
+        width: 31px;
+        height: 31px;
+    }
+
+    .mobile-menu-brand-icon svg {
+        width: 16px;
+        height: 16px;
+    }
+
+    .mobile-menu-close {
+        width: 31px;
+        height: 31px;
+    }
+
+    .mobile-nav-link {
+        min-height: 41px;
+
+        padding:
+            0 9px;
+
+        font-size: 10px;
+    }
+
+    .mobile-find-work-header {
+        min-height: 41px;
+
+        font-size: 10px;
+    }
+
+    .mobile-work-option {
+        min-height: 54px;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE — 380px
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .mobile-menu-button {
+        width: 31px;
+        min-width: 31px;
+        height: 31px;
+    }
+
+    .mobile-menu {
+        left: 5px;
+        right: 5px;
+
+        padding: 7px;
+    }
+
+    .mobile-menu-header {
+        padding:
+            6px 6px 9px;
+    }
+
+    .mobile-menu-brand-text strong {
+        font-size: 10px;
+    }
+
+    .mobile-menu-brand-text span {
+        font-size: 8px;
+    }
+
+    .mobile-nav-link {
+        min-height: 40px;
+
+        font-size: 9.5px;
+    }
+
+    .mobile-account-actions {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =========================================================
+   ACCESSIBILITY
+========================================================= */
+
+.mobile-menu-button:focus-visible,
+.mobile-menu-close:focus-visible,
+.mobile-nav-link:focus-visible,
+.mobile-find-work-header:focus-visible,
+.mobile-work-option:focus-visible,
+.mobile-account-action:focus-visible,
+.mobile-logout-button:focus-visible,
+.mobile-join-trainer:focus-visible {
+    outline: 2px solid #1E63E9;
+
+    outline-offset: 2px;
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .mobile-menu,
+    .mobile-menu-overlay {
+        animation: none;
+    }
+
+    .mobile-nav-link,
+    .mobile-work-option,
+    .mobile-menu-button,
+    .mobile-menu-close,
+    .mobile-account-action,
+    .mobile-logout-button,
+    .mobile-join-trainer {
+        transition: none;
+    }
+
+}
+/* =========================================================
+   PART 5/5
+   FINAL POLISH + ACCESSIBILITY + SCROLLBAR + RESPONSIVE
+   CERTED BRAND SYSTEM
+   ========================================================= */
+
+
+/* ---------------------------------------------------------
+   1. GLOBAL NAVBAR POLISH
+   --------------------------------------------------------- */
+
+.certed-navbar {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+}
+
+.certed-navbar button,
+.certed-navbar a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+.certed-navbar button {
+    font-family: inherit;
+}
+
+.certed-navbar a {
+    outline: none;
+}
+
+
+/* ---------------------------------------------------------
+   2. NAVBAR INNER ALIGNMENT
+   --------------------------------------------------------- */
+
+.certed-navbar .navbar-container {
+    position: relative;
+}
+
+.certed-navbar .navbar-left,
+.certed-navbar .navbar-center,
+.certed-navbar .navbar-right {
+    display: flex;
+    align-items: center;
+}
+
+.certed-navbar .navbar-left {
+    min-width: 0;
+}
+
+.certed-navbar .navbar-navigation {
+    min-width: 0;
+}
+
+
+/* ---------------------------------------------------------
+   3. LOGO FINAL POLISH
+   --------------------------------------------------------- */
+
+.certed-navbar .certed-logo-area {
+    flex-shrink: 0;
+    white-space: nowrap;
+    user-select: none;
+}
+
+.certed-navbar .certed-logo-image {
+    display: block;
+    object-fit: contain;
+    object-position: left center;
+}
+
+
+/* ---------------------------------------------------------
+   4. NAV LINK HOVER EFFECT
+   --------------------------------------------------------- */
+
+.certed-navbar .navbar-link {
+    position: relative;
+    overflow: hidden;
+}
+
+.certed-navbar .navbar-link::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 4px;
+    width: 0;
+    height: 2px;
+    border-radius: 99px;
+    background: #1E63E9;
+    transform: translateX(-50%);
+    transition: width 0.25s ease;
+}
+
+.certed-navbar .navbar-link:hover::after {
+    width: 60%;
+}
+
+.certed-navbar .navbar-link.active::after {
+    width: 70%;
+    background: #0B2D6B;
+}
+
+
+/* ---------------------------------------------------------
+   5. FIND WORK BUTTON
+   --------------------------------------------------------- */
+
+.certed-navbar .find-work-button {
+    position: relative;
+    white-space: nowrap;
+}
+
+.certed-navbar .find-work-button::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: linear-gradient(
+        90deg,
+        rgba(11, 45, 107, 0.05),
+        rgba(30, 99, 233, 0.08)
+    );
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.certed-navbar .find-work-button:hover::before {
+    opacity: 1;
+}
+
+.certed-navbar .find-work-button > * {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* ---------------------------------------------------------
+   6. JOIN TRAINER BUTTON
+   --------------------------------------------------------- */
+
+.certed-navbar .join-trainer-button {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+}
+
+.certed-navbar .join-trainer-button::after {
+    content: "";
+    position: absolute;
+    top: -80%;
+    left: -120%;
+    width: 55%;
+    height: 260%;
+    background: rgba(255, 255, 255, 0.18);
+    transform: rotate(20deg);
+    transition: left 0.65s ease;
+    z-index: -1;
+}
+
+.certed-navbar .join-trainer-button:hover::after {
+    left: 130%;
+}
+
+
+/* ---------------------------------------------------------
+   7. DROPDOWN FINAL POLISH
+   --------------------------------------------------------- */
+
+.certed-navbar .find-work-dropdown,
+.certed-navbar .profile-dropdown {
+    transform-origin: top center;
+    will-change: transform, opacity;
+}
+
+.certed-navbar .work-option {
+    position: relative;
+    overflow: hidden;
+}
+
+.certed-navbar .work-option::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 3px;
+    background: #0B2D6B;
+    transform: scaleY(0);
+    transform-origin: center;
+    transition: transform 0.2s ease;
+    border-radius: 0 4px 4px 0;
+}
+
+.certed-navbar .work-option:hover::before {
+    transform: scaleY(1);
+}
+
+
+/* ---------------------------------------------------------
+   8. NOTIFICATION FINAL POLISH
+   --------------------------------------------------------- */
+
+.certed-navbar .notification-button {
+    position: relative;
+}
+
+.certed-navbar .notification-button svg {
+    transition:
+        transform 0.2s ease,
+        color 0.2s ease;
+}
+
+.certed-navbar .notification-button:hover svg {
+    transform: rotate(-8deg) scale(1.05);
+    color: #0B2D6B;
+}
+
+.certed-navbar .notification-badge {
+    min-width: 17px;
+    height: 17px;
+    padding: 0 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    background: #FF8A00;
+    color: #0B2D6B;
+    font-size: 9px;
+    font-weight: 900;
+    line-height: 1;
+    border: 2px solid #ffffff;
+}
+
+
+/* ---------------------------------------------------------
+   9. PROFILE BUTTON
+   --------------------------------------------------------- */
+
+.certed-navbar .profile-button {
+    position: relative;
+}
+
+.certed-navbar .profile-avatar {
+    flex-shrink: 0;
+}
+
+.certed-navbar .profile-avatar,
+.certed-navbar .profile-avatar-large {
+    user-select: none;
+}
+
+.certed-navbar .profile-details {
+    min-width: 0;
+}
+
+.certed-navbar .profile-details strong,
+.certed-navbar .profile-details span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+
+/* ---------------------------------------------------------
+   10. DROPDOWN SCROLLBAR
+   --------------------------------------------------------- */
+
+.certed-navbar .find-work-dropdown::-webkit-scrollbar,
+.certed-navbar .profile-dropdown::-webkit-scrollbar,
+.certed-navbar .mobile-menu::-webkit-scrollbar {
+    width: 5px;
+}
+
+.certed-navbar .find-work-dropdown::-webkit-scrollbar-track,
+.certed-navbar .profile-dropdown::-webkit-scrollbar-track,
+.certed-navbar .mobile-menu::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.certed-navbar .find-work-dropdown::-webkit-scrollbar-thumb,
+.certed-navbar .profile-dropdown::-webkit-scrollbar-thumb,
+.certed-navbar .mobile-menu::-webkit-scrollbar-thumb {
+    background: rgba(11, 45, 107, 0.20);
+    border-radius: 99px;
+}
+
+.certed-navbar .find-work-dropdown::-webkit-scrollbar-thumb:hover,
+.certed-navbar .profile-dropdown::-webkit-scrollbar-thumb:hover,
+.certed-navbar .mobile-menu::-webkit-scrollbar-thumb:hover {
+    background: rgba(11, 45, 107, 0.40);
+}
+
+
+/* ---------------------------------------------------------
+   11. MOBILE MENU OVERLAY POLISH
+   --------------------------------------------------------- */
+
+.certed-navbar .mobile-menu-overlay {
+    backdrop-filter: blur(3px);
+    -webkit-backdrop-filter: blur(3px);
+}
+
+.certed-navbar .mobile-menu {
+    overscroll-behavior: contain;
+}
+
+.certed-navbar .mobile-menu-header {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: rgba(255, 255, 255, 0.97);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}
+
+
+/* ---------------------------------------------------------
+   12. MOBILE NAVIGATION
+   --------------------------------------------------------- */
+
+.certed-navbar .mobile-nav-link,
+.certed-navbar .mobile-work-option {
+    -webkit-tap-highlight-color: transparent;
+}
+
+.certed-navbar .mobile-nav-link:active,
+.certed-navbar .mobile-work-option:active,
+.certed-navbar .mobile-logout-button:active,
+.certed-navbar .mobile-join-trainer:active {
+    transform: scale(0.985);
+}
+
+
+/* ---------------------------------------------------------
+   13. FOCUS ACCESSIBILITY
+   --------------------------------------------------------- */
+
+.certed-navbar a:focus-visible,
+.certed-navbar button:focus-visible {
+    outline: 3px solid rgba(30, 99, 233, 0.35);
+    outline-offset: 3px;
+}
+
+.certed-navbar .mobile-menu-close:focus-visible,
+.certed-navbar .mobile-menu-button:focus-visible {
+    outline-offset: 2px;
+}
+
+
+/* ---------------------------------------------------------
+   14. DISABLED STATES
+   --------------------------------------------------------- */
+
+.certed-navbar button:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+}
+
+.certed-navbar a[aria-disabled="true"] {
+    pointer-events: none;
+    opacity: 0.55;
+}
+
+
+/* ---------------------------------------------------------
+   15. VERY LARGE SCREENS
+   --------------------------------------------------------- */
+
+@media (min-width: 1440px) {
+
+    .certed-navbar {
+        min-height: 74px;
+    }
+
+    .certed-navbar .navbar-container {
+        max-width: 1440px;
+        margin: 0 auto;
+    }
+
+    .certed-navbar .navbar-navigation {
+        gap: 8px;
+    }
+
+    .certed-navbar .navbar-link {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+
+    .certed-navbar .navbar-right {
+        gap: 12px;
+    }
+}
+
+
+/* ---------------------------------------------------------
+   16. LAPTOP 1200px
+   --------------------------------------------------------- */
+
+@media (max-width: 1200px) {
+
+    .certed-navbar .navbar-container {
+        padding-left: 22px;
+        padding-right: 22px;
+    }
+
+    .certed-navbar .navbar-navigation {
+        gap: 2px;
+    }
+
+    .certed-navbar .navbar-link {
+        padding-left: 10px;
+        padding-right: 10px;
+        font-size: 13px;
+    }
+
+    .certed-navbar .find-work-button {
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    .certed-navbar .join-trainer-button {
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+}
+
+
+/* ---------------------------------------------------------
+   17. TABLET LANDSCAPE
+   --------------------------------------------------------- */
+
+@media (max-width: 900px) {
+
+    .certed-navbar .navbar-container {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .certed-navbar .certed-logo-image {
+        max-width: 135px;
+    }
+
+    .certed-navbar .navbar-link {
+        font-size: 12px;
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+
+    .certed-navbar .find-work-button {
+        font-size: 12px;
+    }
+
+    .certed-navbar .join-trainer-button {
+        font-size: 12px;
+    }
+}
+
+
+/* ---------------------------------------------------------
+   18. MOBILE 760px
+   --------------------------------------------------------- */
+
+@media (max-width: 760px) {
+
+    .certed-navbar {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        width: 100%;
+    }
+
+    .certed-navbar .navbar-container {
+        min-height: 64px;
+        padding: 0 16px;
+    }
+
+    .certed-navbar .certed-logo-image {
+        max-width: 125px;
+        max-height: 38px;
+    }
+
+    .certed-navbar .navbar-right {
+        gap: 7px;
+    }
+
+    .certed-navbar .notification-button {
+        width: 38px;
+        height: 38px;
+    }
+
+    .certed-navbar .profile-button {
+        min-width: 38px;
+        height: 38px;
+        padding: 3px;
+    }
+
+    .certed-navbar .profile-avatar {
+        width: 32px;
+        height: 32px;
+    }
+
+    .certed-navbar .join-trainer-button {
+        min-height: 38px;
+        padding: 0 13px;
+        font-size: 11px;
+    }
+
+    .certed-navbar .mobile-menu-button {
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+        flex-shrink: 0;
+    }
+}
+
+
+/* ---------------------------------------------------------
+   19. MOBILE 600px
+   --------------------------------------------------------- */
+
+@media (max-width: 600px) {
+
+    .certed-navbar .navbar-container {
+        padding: 0 13px;
+    }
+
+    .certed-navbar .certed-logo-image {
+        max-width: 115px;
+    }
+
+    .certed-navbar .join-trainer-button {
+        display: none;
+    }
+
+    .certed-navbar .navbar-right {
+        gap: 6px;
+    }
+
+    .certed-navbar .notification-button {
+        width: 36px;
+        height: 36px;
+    }
+
+    .certed-navbar .profile-button {
+        width: 36px;
+        min-width: 36px;
+        height: 36px;
+    }
+
+    .certed-navbar .profile-avatar {
+        width: 30px;
+        height: 30px;
+    }
+
+    .certed-navbar .mobile-menu-button {
+        width: 38px;
+        height: 38px;
+    }
+
+    .certed-navbar .mobile-menu {
+        width: min(92vw, 390px);
+    }
+}
+
+
+/* ---------------------------------------------------------
+   20. SMALL MOBILE 480px
+   --------------------------------------------------------- */
+
+@media (max-width: 480px) {
+
+    .certed-navbar .navbar-container {
+        min-height: 60px;
+        padding-left: 11px;
+        padding-right: 11px;
+    }
+
+    .certed-navbar .certed-logo-image {
+        max-width: 105px;
+        max-height: 34px;
+    }
+
+    .certed-navbar .notification-button {
+        width: 34px;
+        height: 34px;
+    }
+
+    .certed-navbar .profile-button {
+        width: 34px;
+        min-width: 34px;
+        height: 34px;
+    }
+
+    .certed-navbar .profile-avatar {
+        width: 28px;
+        height: 28px;
+    }
+
+    .certed-navbar .mobile-menu-button {
+        width: 36px;
+        height: 36px;
+        border-radius: 9px;
+    }
+
+    .certed-navbar .mobile-menu {
+        width: 100%;
+        max-width: 100%;
+        border-radius: 0;
+    }
+
+    .certed-navbar .mobile-menu-header {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+}
+
+
+/* ---------------------------------------------------------
+   21. EXTRA SMALL MOBILE 380px
+   --------------------------------------------------------- */
+
+@media (max-width: 380px) {
+
+    .certed-navbar .navbar-container {
+        padding-left: 9px;
+        padding-right: 9px;
+    }
+
+    .certed-navbar .certed-logo-image {
+        max-width: 96px;
+    }
+
+    .certed-navbar .navbar-right {
+        gap: 4px;
+    }
+
+    .certed-navbar .notification-button {
+        width: 32px;
+        height: 32px;
+    }
+
+    .certed-navbar .profile-button {
+        width: 32px;
+        min-width: 32px;
+        height: 32px;
+    }
+
+    .certed-navbar .profile-avatar {
+        width: 26px;
+        height: 26px;
+    }
+
+    .certed-navbar .mobile-menu-button {
+        width: 34px;
+        height: 34px;
+    }
+}
+
+
+/* ---------------------------------------------------------
+   22. ULTRA SMALL 340px
+   --------------------------------------------------------- */
+
+@media (max-width: 340px) {
+
+    .certed-navbar .certed-logo-image {
+        max-width: 88px;
+    }
+
+    .certed-navbar .notification-button {
+        width: 30px;
+        height: 30px;
+    }
+
+    .certed-navbar .profile-button {
+        width: 30px;
+        min-width: 30px;
+        height: 30px;
+    }
+
+    .certed-navbar .profile-avatar {
+        width: 24px;
+        height: 24px;
+    }
+
+    .certed-navbar .mobile-menu-button {
+        width: 32px;
+        height: 32px;
+    }
+}
+
+
+/* ---------------------------------------------------------
+   23. TOUCH DEVICES
+   --------------------------------------------------------- */
+
+@media (hover: none) and (pointer: coarse) {
+
+    .certed-navbar .navbar-link:hover::after {
+        width: 0;
+    }
+
+    .certed-navbar .navbar-link.active::after {
+        width: 65%;
+    }
+
+    .certed-navbar .work-option:hover::before {
+        transform: scaleY(0);
+    }
+
+    .certed-navbar .work-option:active::before {
+        transform: scaleY(1);
+    }
+
+    .certed-navbar .join-trainer-button::after {
+        display: none;
+    }
+
+    .certed-navbar .notification-button:hover svg {
+        transform: none;
+    }
+}
+
+
+/* ---------------------------------------------------------
+   24. REDUCED MOTION
+   --------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .certed-navbar *,
+    .certed-navbar *::before,
+    .certed-navbar *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+
+/* ---------------------------------------------------------
+   25. DARK SYSTEM MODE PROTECTION
+   Keep CertED navbar light even if browser is dark.
+   --------------------------------------------------------- */
+
+@media (prefers-color-scheme: dark) {
+
+    .certed-navbar {
+        color-scheme: light;
+    }
+}
+
+
+/* ---------------------------------------------------------
+   26. FINAL BODY SAFETY
+   --------------------------------------------------------- */
+
+html {
+    overflow-x: hidden;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+body::-webkit-scrollbar {
+    width: 6px;
+}
+
+body::-webkit-scrollbar-track {
+    background: #EEEEEE;
+}
+
+body::-webkit-scrollbar-thumb {
+    background: #1E63E9;
+    border-radius: 99px;
+}
+
+body::-webkit-scrollbar-thumb:hover {
+    background: #0B2D6B;
+}
+
+
+/* ---------------------------------------------------------
+   27. SELECTION BRANDING
+   --------------------------------------------------------- */
+
+.certed-navbar ::selection {
+    background: rgba(30, 99, 233, 0.25);
+    color: #0B2D6B;
+}
+
+
+/* ---------------------------------------------------------
+   28. FINAL MOBILE SAFE AREA
+   --------------------------------------------------------- */
+
+@supports (padding: env(safe-area-inset-bottom)) {
+
+    .certed-navbar .mobile-menu {
+        padding-bottom: max(
+            20px,
+            env(safe-area-inset-bottom)
+        );
+    }
+}
+
+/* NOTIFICATION DROPDOWN */
+
+.notification-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.notification-dropdown {
+    position: absolute;
+    top: calc(100% + 15px);
+    right: -90px;
+    width: 420px;
+    max-width: calc(100vw - 30px);
+    background: #fff;
+    border: 1px solid #e8e4ed;
+    border-radius: 15px;
+    box-shadow: 0 12px 35px rgba(35, 20, 55, 0.16);
+    z-index: 9999;
+    overflow: hidden;
+}
+
+.notification-dropdown-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 20px;
+    border-bottom: 1px solid #eeeaf2;
+}
+
+.notification-dropdown-header h3 {
+    margin: 0 0 4px;
+    color: #292333;
+    font-size: 17px;
+}
+
+.notification-dropdown-header span {
+    color: #e05252;
+    font-size: 12px;
+}
+
+.notification-dropdown-header button {
+    border: none;
+    background: transparent;
+    color: #0B2D6B;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.notification-dropdown-list {
+    max-height: 420px;
+    overflow-y: auto;
+}
+
+.notification-dropdown-item {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    padding: 17px 18px;
+    border: none;
+    border-bottom: 1px solid #f0edf3;
+    text-align: left;
+    cursor: pointer;
+    background: #fff;
+}
+
+.notification-dropdown-item.unread {
+    background: #f0f6ff;
+}
+
+.notification-dropdown-item:hover {
+    background: #f7f3fc;
+}
+
+.notification-dropdown-icon {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #1E63E9;
+    background: #eee8fc;
+}
+
+.notification-dropdown-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.notification-dropdown-content strong {
+    display: block;
+    margin-bottom: 4px;
+    color: #292333;
+    font-size: 14px;
+}
+
+.notification-dropdown-content p {
+    margin: 0;
+    color: #77717f;
+    font-size: 13px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.notification-dropdown-content span {
+    display: block;
+    margin-top: 7px;
+    color: #99919f;
+    font-size: 11px;
+}
+
+.notification-unread-dot {
+    width: 9px;
+    height: 9px;
+    flex-shrink: 0;
+    margin-top: 7px;
+    border-radius: 50%;
+    background: #2866e8;
+}
+
+.notification-dropdown-empty {
+    padding: 35px 15px;
+    text-align: center;
+    color: #8b8295;
+}
+
+.notification-dropdown-empty p {
+    margin-bottom: 0;
+    font-size: 13px;
+}
+
+.notification-dropdown-footer {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-top: 1px solid #eeeaf2;
+    background: #fff;
+    color: #0B2D6B;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.notification-dropdown-footer:hover {
+    background: #f8f5fc;
+}
+
+@media (max-width: 600px) {
+    .notification-dropdown {
+        position: fixed;
+        top: 75px;
+        right: 12px;
+        width: calc(100vw - 24px);
+    }
+}
+/* ===== HAMBURGER MENU VISIBILITY FIX ===== */
+
+@media (max-width: 760px) {
+    .certed-navbar .mobile-menu-button {
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+
+        visibility: visible !important;
+        opacity: 1 !important;
+
+        position: relative;
+        z-index: 10000;
+
+        flex-shrink: 0;
+    }
+}
+/* =========================================
+   MOBILE NAVIGATION — TARGETED FIX
+   ========================================= */
+
+@media (max-width: 760px) {
+  .mobile-navigation {
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 16px;
+    right: 16px;
+    z-index: 9999;
+
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    padding: 18px;
+
+    background: #ffffff;
+    border: 1px solid rgba(30, 99, 233, 0.12);
+    border-radius: 18px;
+
+    box-shadow: 0 16px 40px rgba(11, 45, 107, 0.14);
+
+    max-height: calc(100vh - 100px);
+    overflow-y: auto;
+
+    animation: mobileNavigationFadeIn 0.22s ease;
+  }
+
+  .mobile-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+    padding: 13px 15px;
+
+    color: #0b2d6b;
+    background: transparent;
+
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+
+    border-radius: 10px;
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+
+  .mobile-link:hover,
+  .mobile-link:focus-visible {
+    color: #1e63e9;
+    background: rgba(30, 99, 233, 0.07);
+  }
+
+  .mobile-login-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 46px;
+    padding: 12px 18px;
+
+    color: #1e63e9;
+    background: #ffffff;
+
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+
+    border: 1px solid #1e63e9;
+    border-radius: 12px;
+
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+
+  .mobile-login-button:hover {
+    color: #ffffff;
+    background: #1e63e9;
+  }
+
+  .mobile-join-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 46px;
+    padding: 12px 18px;
+
+    color: #ffffff;
+    background: linear-gradient(135deg, #1e63e9, #7315c7);
+
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+
+    border: none;
+    border-radius: 12px;
+
+    box-shadow: 0 6px 16px rgba(30, 99, 233, 0.2);
+
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .mobile-join-button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(30, 99, 233, 0.28);
+  }
+
+  .mobile-login-button:active,
+  .mobile-join-button:active {
+    transform: scale(0.98);
+  }
+}
+
+@keyframes mobileNavigationFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================
+   MOBILE MENU — COMPACT ICON + TEXT ALIGNMENT
+   ========================================= */
+
+@media (max-width: 760px) {
+  .mobile-navigation {
+    align-items: stretch;
+    gap: 5px;
+    padding: 16px;
+  }
+
+  .mobile-link {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start !important;
+    gap: 12px;
+
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 14px;
+
+    text-align: left;
+    font-size: 15px;
+    font-weight: 600;
+
+    border-radius: 10px;
+  }
+
+  /* Keep icons beside the text */
+  .mobile-link svg {
+    flex: 0 0 18px;
+    width: 18px;
+    height: 18px;
+    margin: 0;
+  }
+
+  /* Prevent text from being pushed to the right */
+  .mobile-link span {
+    flex: 0 1 auto;
+    text-align: left;
+  }
+
+  .mobile-account-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-top: 8px;
+  }
+
+  .mobile-login-button,
+  .mobile-join-button {
+    width: 100%;
+    min-height: 44px;
+  }
+}
+/* =========================================================
+   END OF NAVBAR CSS — PART 5/5
+   ========================================================= */

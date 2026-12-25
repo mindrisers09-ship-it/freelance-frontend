@@ -1,0 +1,94 @@
+
+{
+  "navbar": {
+    "home": "Accueil",
+    "findWork": "Trouver du travail",
+    "findWorkDescription": "Découvrez votre prochaine opportunité de formation",
+    "findJobs": "Trouver des emplois",
+    "findJobsDescription": "Parcourir les emplois disponibles pour les formateurs",
+    "freelanceProjects": "Projets freelance",
+    "freelanceProjectsDescription": "Découvrez des opportunités freelance flexibles",
+    "findFreelancers": "Trouver des freelances",
+    "hireTrainers": "Recruter des formateurs",
+    "applications": "Candidatures",
+    "login": "Se connecter",
+    "joinTrainer": "Devenir formateur",
+    "notifications": "Notifications",
+    "myAccount": "Mon compte",
+    "dashboard": "Tableau de bord",
+    "myProfile": "Mon profil",
+    "myApplications": "Mes candidatures",
+    "settings": "Paramètres",
+    "signOut": "Se déconnecter"
+  },
+  "common": {
+    "account": "Compte",
+    "userAccount": "Compte utilisateur",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "location": "Lieu",
+    "experience": "Expérience",
+    "apply": "Postuler maintenant",
+    "viewProfile": "Voir le profil",
+    "selectLanguage": "Choisir la langue",
+    "mainNavigation": "Navigation principale",
+    "mobileNavigation": "Navigation mobile",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu"
+  },
+  "home": {
+    "title": "Trouvez le bon formateur freelance",
+    "subtitle": "Connectez-vous avec des formateurs expérimentés pour vos besoins de formation",
+    "search": "Rechercher des formateurs",
+    "browseJobs": "Parcourir les emplois"
+  },
+  "login": {
+    "welcomeBadge": "BIENVENUE CHEZ CERTED",
+    "heroTitle1": "Donner du pouvoir à",
+    "heroHighlight1": " l'apprentissage.",
+    "heroTitle2": "Construire",
+    "heroHighlight2": " des carrières.",
+    "heroDescription": "Accédez à votre compte CertED et gérez vos formations, votre apprentissage et vos opportunités professionnelles depuis une plateforme puissante.",
+
+    "platformTitle": "Plateforme CertED",
+    "platformSubtitle": "Apprendre • Se connecter • Évoluer",
+
+    "featureTrainingTitle": "Opportunités de formation",
+    "featureTrainingDescription": "Accédez à des programmes d'apprentissage de qualité",
+
+    "featureNetworkTitle": "Réseau professionnel",
+    "featureNetworkDescription": "Connectez-vous avec des formateurs et des partenaires",
+
+    "featureCareerTitle": "Opportunités de carrière",
+    "featureCareerDescription": "Découvrez de nouvelles opportunités professionnelles",
+
+    "accountLogin": "CONNEXION AU COMPTE",
+    "welcomeBack": "Bon retour !",
+    "signInDescription": "Connectez-vous pour accéder à votre compte.",
+
+    "emailLabel": "Adresse e-mail",
+    "emailPlaceholder": "Saisissez votre adresse e-mail",
+
+    "passwordLabel": "Mot de passe",
+    "passwordPlaceholder": "Saisissez votre mot de passe",
+
+    "showPassword": "Afficher le mot de passe",
+    "hidePassword": "Masquer le mot de passe",
+
+    "securityMessage": "Vos informations de connexion sont protégées en toute sécurité.",
+
+    "loggingIn": "Connexion en cours...",
+    "loginButton": "Se connecter au compte",
+
+    "noAccount": "Vous n'avez pas de compte ?",
+    "registerNow": "S'inscrire maintenant",
+
+    "secureAccess": "Accès sécurisé",
+
+    "validation": "Veuillez saisir votre adresse e-mail et votre mot de passe",
+    "success": "Connexion réussie",
+    "invalidCredentials": "Adresse e-mail ou mot de passe incorrect",
+    "serverError": "Le serveur ne répond pas. Veuillez vérifier le serveur Spring Boot.",
+    "roleNotConfigured": "Le rôle de l'utilisateur n'est pas configuré : {{role}}"
+  }
+}

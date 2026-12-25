@@ -1,0 +1,461 @@
+.admin-navbar {
+    width: 100%;
+    height: 70px;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 25px;
+    box-sizing: border-box;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+
+/* ==========================================
+   LEFT
+========================================== */
+
+.admin-navbar-left {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.admin-logo {
+    font-size: 21px;
+    font-weight: 700;
+    color: #1e293b;
+    margin-right: 15px;
+}
+
+.admin-nav-link {
+    text-decoration: none;
+    color: #64748b;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    padding: 8px 4px;
+}
+
+.admin-nav-link:hover {
+    color: #2563eb;
+}
+
+.admin-nav-link.active {
+    color: #2563eb;
+    font-weight: 600;
+}
+
+
+/* ==========================================
+   RIGHT
+========================================== */
+
+.admin-navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+
+/* ==========================================
+   NOTIFICATION
+========================================== */
+
+.notification-container {
+    position: relative;
+}
+
+.notification-btn {
+    width: 42px;
+    height: 42px;
+
+    border: none;
+    background: #f8fafc;
+
+    border-radius: 50%;
+
+    font-size: 20px;
+
+    cursor: pointer;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.notification-btn:hover {
+    background: #eef2ff;
+}
+
+
+/* ==========================================
+   BADGE
+========================================== */
+
+.notification-badge {
+    position: absolute;
+
+    top: -3px;
+    right: -3px;
+
+    min-width: 19px;
+    height: 19px;
+
+    padding: 0 4px;
+
+    background: #ef4444;
+    color: white;
+
+    border-radius: 20px;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid white;
+}
+
+
+/* ==========================================
+   DROPDOWN
+========================================== */
+
+.notification-dropdown {
+    position: absolute;
+
+    top: 53px;
+    right: -90px;
+
+    width: 380px;
+
+    background: white;
+
+    border-radius: 12px;
+
+    border: 1px solid #e5e7eb;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.15);
+
+    overflow: hidden;
+}
+
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.notification-header {
+    height: 60px;
+
+    padding: 0 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.notification-header strong {
+    font-size: 16px;
+    color: #1e293b;
+}
+
+.header-count {
+    margin-left: 8px;
+
+    font-size: 11px;
+
+    color: #ef4444;
+}
+
+.mark-all-btn {
+    border: none;
+    background: transparent;
+
+    color: #2563eb;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+
+/* ==========================================
+   LIST
+========================================== */
+
+.notification-list {
+    max-height: 420px;
+    overflow-y: auto;
+}
+
+.notification-list::-webkit-scrollbar {
+    width: 5px;
+}
+
+.notification-list::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+}
+
+
+/* ==========================================
+   ITEM
+========================================== */
+
+.notification-item {
+    position: relative;
+
+    display: flex;
+
+    gap: 12px;
+
+    padding: 15px 18px;
+
+    border-bottom: 1px solid #f1f5f9;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.notification-item:hover {
+    background: #f8fafc;
+}
+
+.notification-item.unread {
+    background: #eff6ff;
+}
+
+
+/* ==========================================
+   ICON
+========================================== */
+
+.notification-icon {
+    width: 38px;
+    height: 38px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: #e0e7ff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 18px;
+}
+
+
+/* ==========================================
+   CONTENT
+========================================== */
+
+.notification-content {
+    flex: 1;
+}
+
+.notification-title {
+    font-size: 13px;
+
+    font-weight: 700;
+
+    color: #1e293b;
+
+    margin-bottom: 4px;
+}
+
+.notification-message {
+    font-size: 12px;
+
+    line-height: 1.5;
+
+    color: #64748b;
+}
+
+.notification-time {
+    margin-top: 6px;
+
+    font-size: 10px;
+
+    color: #94a3b8;
+}
+
+
+/* ==========================================
+   UNREAD DOT
+========================================== */
+
+.unread-dot {
+    width: 8px;
+    height: 8px;
+
+    background: #2563eb;
+
+    border-radius: 50%;
+
+    margin-top: 5px;
+}
+
+
+/* ==========================================
+   EMPTY
+========================================== */
+
+.no-notification {
+    padding: 45px 20px;
+
+    text-align: center;
+
+    color: #94a3b8;
+}
+
+.empty-icon {
+    font-size: 30px;
+
+    margin-bottom: 10px;
+}
+
+.no-notification p {
+    margin: 0;
+
+    font-size: 13px;
+}
+
+
+/* ==========================================
+   ADMIN USER
+========================================== */
+
+.admin-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.admin-avatar {
+    width: 38px;
+    height: 38px;
+
+    border-radius: 50%;
+
+    background: #2563eb;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.admin-user-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.admin-name {
+    font-size: 13px;
+
+    font-weight: 600;
+
+    color: #1e293b;
+}
+
+.admin-role {
+    font-size: 10px;
+
+    color: #64748b;
+
+    margin-top: 2px;
+}
+
+
+/* ==========================================
+   LOGOUT
+========================================== */
+
+.admin-logout {
+    border: none;
+
+    background: #fee2e2;
+    color: #dc2626;
+
+    padding: 8px 14px;
+
+    border-radius: 7px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.admin-logout:hover {
+    background: #fecaca;
+}
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 1000px) {
+
+    .admin-nav-link {
+        display: none;
+    }
+
+    .admin-user-info {
+        display: none;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .admin-navbar {
+        padding: 0 12px;
+    }
+
+    .admin-logo {
+        font-size: 17px;
+    }
+
+    .admin-navbar-right {
+        gap: 10px;
+    }
+
+    .notification-dropdown {
+        position: fixed;
+
+        top: 70px;
+        left: 10px;
+        right: 10px;
+
+        width: auto;
+    }
+
+}

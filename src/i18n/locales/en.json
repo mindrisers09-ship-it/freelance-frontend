@@ -1,0 +1,103 @@
+
+{
+  "navbar": {
+    "home": "Home",
+    "findWork": "Find Work",
+    "findWorkDescription": "Discover your next training opportunity",
+    "findJobs": "Find Jobs",
+    "findJobsDescription": "Browse available trainer jobs",
+    "freelanceProjects": "Freelance Projects",
+    "freelanceProjectsDescription": "Explore flexible freelance opportunities",
+    "findFreelancers": "Find Freelancers",
+    "hireTrainers": "Hire Trainers",
+    "applications": "Applications",
+    "login": "login",
+    "joinTrainer": "Join as Trainer",
+    "notifications": "Notifications",
+    "myAccount": "My Account",
+    "dashboard": "Dashboard",
+    "myProfile": "My Profile",
+    "myApplications": "My Applications",
+    "settings": "Settings",
+    "signOut": "Sign out"
+  },
+
+  "common": {
+    "account": "Account",
+    "userAccount": "User Account",
+    "search": "Search",
+    "filter": "Filter",
+    "location": "Location",
+    "experience": "Experience",
+    "apply": "Apply Now",
+    "viewProfile": "View Profile",
+    "selectLanguage": "Select Language",
+    "mainNavigation": "Main navigation",
+    "mobileNavigation": "Mobile navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+
+  "home": {
+    "title": "Find the Right Freelance Trainer",
+    "subtitle": "Connect with experienced trainers for your training requirements",
+    "search": "Search Trainers",
+    "browseJobs": "Browse Jobs"
+  },
+
+
+  "login": {
+    "welcomeBadge": "WELCOME TO CERTED",
+    "heroTitle1": "Empowering",
+    "heroHighlight1": " Learning.",
+    "heroTitle2": "Building",
+    "heroHighlight2": " Careers.",
+    "heroDescription": "Access your CertED account and manage your training, learning and professional opportunities from one powerful platform.",
+
+    "platformTitle": "CertED Platform",
+    "platformSubtitle": "Learn • Connect • Grow",
+
+    "featureTrainingTitle": "Training Opportunities",
+    "featureTrainingDescription": "Access quality learning programs",
+
+    "featureNetworkTitle": "Professional Network",
+    "featureNetworkDescription": "Connect with trainers & partners",
+
+    "featureCareerTitle": "Career Opportunities",
+    "featureCareerDescription": "Discover new professional opportunities",
+
+    "accountLogin": "ACCOUNT LOGIN",
+    "welcomeBack": "Welcome back!",
+    "signInDescription": "Sign in to access your account.",
+
+    "emailLabel": "Email address",
+    "emailPlaceholder": "name@example.com",
+    "invalidEmail": "Enter a valid email address",
+
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "Enter your password",
+    "forgotPassword": "Forgot password?",
+
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+
+    "securityMessage": "Your login information is securely protected.",
+
+    "loggingIn": "Signing in...",
+    "loginButton": "Sign in",
+
+    "noAccount": "Don't have an account?",
+    "registerNow": "Create an account",
+
+    "secureAccess": "Secure Access",
+
+    "validation": "Please enter email and password",
+    "success": "Login successful",
+    "invalidCredentials": "Invalid email or password",
+    "serverError": "Server not responding. Please check the Spring Boot server.",
+    "roleNotConfigured": "User role is not configured: {{role}}"
+}
+}
+
+
+

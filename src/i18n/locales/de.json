@@ -1,0 +1,94 @@
+
+{
+  "navbar": {
+    "home": "Startseite",
+    "findWork": "Arbeit finden",
+    "findWorkDescription": "Entdecken Sie Ihre nächste Trainingsmöglichkeit",
+    "findJobs": "Jobs finden",
+    "findJobsDescription": "Verfügbare Trainer-Jobs durchsuchen",
+    "freelanceProjects": "Freelance-Projekte",
+    "freelanceProjectsDescription": "Flexible Freelance-Möglichkeiten entdecken",
+    "findFreelancers": "Freelancer finden",
+    "hireTrainers": "Trainer engagieren",
+    "applications": "Bewerbungen",
+    "login": "Anmelden",
+    "joinTrainer": "Als Trainer beitreten",
+    "notifications": "Benachrichtigungen",
+    "myAccount": "Mein Konto",
+    "dashboard": "Dashboard",
+    "myProfile": "Mein Profil",
+    "myApplications": "Meine Bewerbungen",
+    "settings": "Einstellungen",
+    "signOut": "Abmelden"
+  },
+  "common": {
+    "account": "Konto",
+    "userAccount": "Benutzerkonto",
+    "search": "Suchen",
+    "filter": "Filter",
+    "location": "Standort",
+    "experience": "Erfahrung",
+    "apply": "Jetzt bewerben",
+    "viewProfile": "Profil ansehen",
+    "selectLanguage": "Sprache auswählen",
+    "mainNavigation": "Hauptnavigation",
+    "mobileNavigation": "Mobile Navigation",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen"
+  },
+  "home": {
+    "title": "Finden Sie den richtigen Freelance-Trainer",
+    "subtitle": "Verbinden Sie sich mit erfahrenen Trainern für Ihre Trainingsanforderungen",
+    "search": "Trainer suchen",
+    "browseJobs": "Jobs durchsuchen"
+  },
+  "login": {
+    "welcomeBadge": "WILLKOMMEN BEI CERTED",
+    "heroTitle1": "Lernen",
+    "heroHighlight1": " stärken.",
+    "heroTitle2": "Karrieren",
+    "heroHighlight2": " aufbauen.",
+    "heroDescription": "Greifen Sie auf Ihr CertED-Konto zu und verwalten Sie Ihre Schulungen, Lernangebote und beruflichen Möglichkeiten über eine leistungsstarke Plattform.",
+
+    "platformTitle": "CertED-Plattform",
+    "platformSubtitle": "Lernen • Vernetzen • Wachsen",
+
+    "featureTrainingTitle": "Weiterbildungsmöglichkeiten",
+    "featureTrainingDescription": "Nutzen Sie hochwertige Lernprogramme",
+
+    "featureNetworkTitle": "Professionelles Netzwerk",
+    "featureNetworkDescription": "Vernetzen Sie sich mit Trainern und Partnern",
+
+    "featureCareerTitle": "Karrieremöglichkeiten",
+    "featureCareerDescription": "Entdecken Sie neue berufliche Möglichkeiten",
+
+    "accountLogin": "KONTO-LOGIN",
+    "welcomeBack": "Willkommen zurück!",
+    "signInDescription": "Melden Sie sich an, um mit Ihrem Konto fortzufahren.",
+
+    "emailLabel": "E-Mail-Adresse",
+    "emailPlaceholder": "Geben Sie Ihre E-Mail-Adresse ein",
+
+    "passwordLabel": "Passwort",
+    "passwordPlaceholder": "Geben Sie Ihr Passwort ein",
+
+    "showPassword": "Passwort anzeigen",
+    "hidePassword": "Passwort ausblenden",
+
+    "securityMessage": "Ihre Anmeldeinformationen sind sicher geschützt.",
+
+    "loggingIn": "Anmeldung läuft...",
+    "loginButton": "Zum Konto anmelden",
+
+    "noAccount": "Sie haben noch kein Konto?",
+    "registerNow": "Jetzt registrieren",
+
+    "secureAccess": "Sicherer Zugriff",
+
+    "validation": "Bitte geben Sie E-Mail-Adresse und Passwort ein",
+    "success": "Anmeldung erfolgreich",
+    "invalidCredentials": "Ungültige E-Mail-Adresse oder Passwort",
+    "serverError": "Server antwortet nicht. Bitte überprüfen Sie den Spring Boot-Server.",
+    "roleNotConfigured": "Die Benutzerrolle ist nicht konfiguriert: {{role}}"
+  }
+}

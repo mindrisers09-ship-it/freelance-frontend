@@ -1,0 +1,5267 @@
+/* Colors updated to WorkDo palette: Navy #0B2D6B · Royal Blue #1E63E9 · Purple #7315C7 · Orange #FF8A00 · Deep Orange #FF5A00 · White #FFFFFF */
+/* =========================================================
+   CERTED - BECOME A PARTNER
+   Clean + Premium + Readable + Responsive
+========================================================= */
+
+.partner-page {
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    box-sizing: border-box;
+    padding: 55px 28px 70px;
+margin-top: 62px;
+    background:
+        radial-gradient(
+            circle at 5% 10%,
+            rgba(30, 99, 233, 0.14),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 95% 90%,
+            rgba(255, 138, 0, 0.14),
+            transparent 30%
+        ),
+        linear-gradient(135deg, #F9FAFC, #F0F3F9, #F4F7FD);
+}
+
+/* Background circles */
+
+.partner-bg-circle {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.partner-bg-circle-one {
+    width: 480px;
+    height: 480px;
+    top: -270px;
+    right: -180px;
+
+    border: 1px solid rgba(30, 99, 233, 0.10);
+
+    box-shadow:
+        0 0 0 35px rgba(30, 99, 233, 0.025),
+        0 0 0 75px rgba(30, 99, 233, 0.018);
+}
+
+.partner-bg-circle-two {
+    width: 380px;
+    height: 380px;
+    bottom: -240px;
+    left: -180px;
+
+    border: 1px solid rgba(255, 138, 0, 0.15);
+}
+
+/* =========================================================
+   MAIN WRAPPER
+========================================================= */
+
+.partner-wrapper {
+    width: min(1240px, 100%);
+    margin: auto;
+
+    position: relative;
+    z-index: 2;
+
+    display: grid;
+    grid-template-columns: 0.85fr 1.35fr;
+
+    gap: 45px;
+    align-items: start;
+}
+
+/* =========================================================
+   LEFT INTRO
+========================================================= */
+
+.partner-intro {
+    padding: 18px 5px;
+    animation: partnerIntro 0.65s ease both;
+}
+
+@keyframes partnerIntro {
+    from {
+        opacity: 0;
+        transform: translateX(-25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Badge */
+
+.partner-intro-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 9px 14px;
+    margin-bottom: 20px;
+
+    border-radius: 999px;
+
+    background: rgba(11, 45, 107, 0.07);
+    border: 1px solid rgba(11, 45, 107, 0.10);
+
+    color: #0B2D6B;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.partner-intro-badge svg {
+    color: #1E63E9;
+}
+
+/* Heading */
+
+.partner-intro h1 {
+    margin: 0;
+
+    max-width: 560px;
+
+    color: #0B2D6B;
+
+    font-size: clamp(42px, 4.5vw, 62px);
+    line-height: 1.02;
+
+    font-weight: 900;
+    letter-spacing: -2px;
+}
+
+.partner-intro h1 span {
+    color: #1E63E9;
+}
+
+/* Description */
+
+.partner-intro-text {
+    max-width: 540px;
+
+    margin: 20px 0 0;
+
+    color: #686D76;
+
+    font-size: 15px;
+    line-height: 1.75;
+
+    font-weight: 500;
+}
+
+/* =========================================================
+   VISUAL
+========================================================= */
+
+.partner-visual {
+    height: 245px;
+
+    margin: 28px 0 25px;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Orbit */
+
+.visual-orbit {
+    position: absolute;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(30, 99, 233, 0.17);
+}
+
+.orbit-a {
+    width: 175px;
+    height: 175px;
+
+    animation: orbitRotate 15s linear infinite;
+}
+
+.orbit-b {
+    width: 245px;
+    height: 135px;
+
+    transform: rotate(28deg);
+
+    border-color: rgba(255, 138, 0, 0.35);
+
+    animation: orbitRotateReverse 18s linear infinite;
+}
+
+.orbit-c {
+    width: 285px;
+    height: 190px;
+
+    transform: rotate(-25deg);
+
+    border-color: rgba(11, 45, 107, 0.08);
+}
+
+@keyframes orbitRotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes orbitRotateReverse {
+    from {
+        transform: rotate(28deg);
+    }
+
+    to {
+        transform: rotate(-332deg);
+    }
+}
+
+/* Main icon */
+
+.visual-main-icon {
+    width: 105px;
+    height: 105px;
+
+    position: relative;
+    z-index: 4;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 28px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1E63E9,
+            #7315C7
+        );
+
+    color: #FF8A00;
+
+    box-shadow:
+        0 20px 40px rgba(11, 45, 107, 0.24);
+
+    transform: rotate(-4deg);
+
+    animation: visualFloat 4s ease-in-out infinite;
+}
+
+@keyframes visualFloat {
+    0%,
+    100% {
+        transform: translateY(0) rotate(-4deg);
+    }
+
+    50% {
+        transform: translateY(-9px) rotate(2deg);
+    }
+}
+
+/* Floating icons */
+
+.floating-icon {
+    width: 48px;
+    height: 48px;
+
+    position: absolute;
+    z-index: 5;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 14px;
+
+    background: #ffffff;
+
+    color: #0B2D6B;
+
+    border: 1px solid rgba(11, 45, 107, 0.09);
+
+    box-shadow:
+        0 12px 28px rgba(11, 45, 107, 0.13);
+
+    animation: floatingIcon 4s ease-in-out infinite;
+}
+
+.floating-one {
+    top: 10px;
+    left: 22%;
+}
+
+.floating-two {
+    right: 17%;
+    top: 45px;
+
+    animation-delay: 0.8s;
+}
+
+.floating-three {
+    bottom: 8px;
+    left: 33%;
+
+    animation-delay: 1.4s;
+}
+
+@keyframes floatingIcon {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+/* Mini card */
+
+.visual-mini-card {
+    position: absolute;
+
+    z-index: 6;
+
+    right: 4%;
+    bottom: 0;
+
+    padding: 12px 16px;
+
+    display: flex;
+    flex-direction: column;
+
+    border-radius: 12px;
+
+    background: #ffffff;
+
+    border: 1px solid rgba(11, 45, 107, 0.08);
+
+    box-shadow:
+        0 12px 30px rgba(11, 45, 107, 0.11);
+}
+
+.visual-mini-card strong {
+    color: #0B2D6B;
+
+    font-size: 12px;
+    font-weight: 850;
+}
+
+.visual-mini-card span {
+    margin-top: 3px;
+
+    color: #81858E;
+
+    font-size: 10px;
+}
+
+/* =========================================================
+   BENEFITS
+========================================================= */
+
+.partner-benefits {
+    margin-top: 10px;
+}
+
+.partner-benefits h3 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    margin: 0 0 15px;
+
+    color: #0B2D6B;
+
+    font-size: 16px;
+    font-weight: 850;
+}
+
+.partner-benefits h3 span {
+    width: 5px;
+    height: 19px;
+
+    display: inline-block;
+
+    border-radius: 20px;
+
+    background: #FF8A00;
+}
+
+.benefit-list {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 12px;
+}
+
+.benefit-item {
+    display: flex;
+
+    gap: 11px;
+
+    padding: 13px;
+
+    border-radius: 12px;
+
+    background: rgba(255, 255, 255, 0.75);
+
+    border: 1px solid rgba(11, 45, 107, 0.07);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.benefit-item:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 25px rgba(11, 45, 107, 0.09);
+}
+
+.benefit-icon {
+    width: 36px;
+    height: 36px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 9px;
+
+    background: rgba(11, 45, 107, 0.07);
+
+    color: #0B2D6B;
+}
+
+.benefit-item strong {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: #393E48;
+
+    font-size: 11px;
+    font-weight: 850;
+}
+
+.benefit-item p {
+    margin: 0;
+
+    color: #82868D;
+
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+/* Trust */
+
+.partner-trust-row {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 18px;
+
+    margin-top: 20px;
+}
+
+.partner-trust-row div {
+    display: flex;
+    align-items: center;
+
+    gap: 6px;
+
+    color: #6A6E76;
+
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.partner-trust-row svg {
+    color: #1E63E9;
+}
+
+/* =========================================================
+   FORM CARD
+========================================================= */
+
+/* error of phone number */
+.input-error {
+    border: 1px solid #dc2626 !important;
+}
+
+.field-error {
+    display: block;
+    color: #dc2626;
+    font-size: 12px;
+    margin-top: 5px;
+}
+.partner-card {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 32px 34px 35px;
+
+    background: rgba(255, 255, 255, 0.97);
+
+    border: 1px solid rgba(11, 45, 107, 0.09);
+
+    border-radius: 22px;
+
+    box-shadow:
+        0 25px 65px rgba(11, 45, 107, 0.12),
+        0 5px 18px rgba(11, 45, 107, 0.04);
+
+    animation: partnerForm 0.65s ease both;
+}
+
+@keyframes partnerForm {
+    from {
+        opacity: 0;
+        transform: translateX(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* =========================================================
+   FORM HEADER
+========================================================= */
+
+.form-top {
+    display: flex;
+    align-items: center;
+
+    gap: 14px;
+
+    padding-bottom: 21px;
+    margin-bottom: 22px;
+
+    border-bottom:
+        1px solid rgba(11, 45, 107, 0.08);
+}
+
+.form-top-icon {
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 13px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1E63E9,
+            #7315C7
+        );
+
+    color: #FF8A00;
+}
+
+.form-top span {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #1E63E9;
+
+    font-size: 9px;
+    font-weight: 850;
+
+    letter-spacing: 1.2px;
+}
+
+.form-top h2 {
+    margin: 0;
+
+    color: #0B2D6B;
+
+    font-size: 23px;
+
+    line-height: 1.2;
+
+    font-weight: 900;
+}
+
+.form-top p {
+    margin: 6px 0 0;
+
+    color: #82868D;
+
+    font-size: 11px;
+}
+
+/* =========================================================
+   SECTION TITLE
+========================================================= */
+
+.form-section-title {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+
+    margin: 24px 0 13px;
+
+    padding-bottom: 9px;
+
+    border-bottom:
+        1px solid rgba(11, 45, 107, 0.06);
+}
+
+.form-section-title:first-of-type {
+    margin-top: 0;
+}
+
+.section-title-icon {
+    width: 31px;
+    height: 31px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 8px;
+
+    color: #0B2D6B;
+
+    background:
+        rgba(11, 45, 107, 0.07);
+}
+
+.form-section-title h3 {
+    margin: 0;
+
+    color: #0B2D6B;
+
+    font-size: 13px;
+    font-weight: 850;
+}
+
+.form-section-title span {
+    display: block;
+
+    margin-top: 3px;
+
+    color: #93979E;
+
+    font-size: 9px;
+}
+
+/* =========================================================
+   FORM GRID
+========================================================= */
+
+.grid {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 14px 17px;
+}
+
+.grid > div {
+    min-width: 0;
+}
+
+.grid > div.full {
+    grid-column: 1 / -1;
+}
+
+/* Labels */
+
+.partner-card label {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #444952;
+
+    font-size: 10px;
+
+    line-height: 1.3;
+
+    font-weight: 800;
+}
+
+.required {
+    margin-left: 3px;
+
+    color: #FF5A00;
+}
+
+/* =========================================================
+   INPUTS
+========================================================= */
+
+.partner-card input,
+.partner-card select,
+.partner-card textarea {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    outline: none;
+
+    border:
+        1px solid rgba(11, 45, 107, 0.12);
+
+    border-radius: 9px;
+
+    background: #ffffff;
+
+    color: #2D3037;
+
+    font-family: inherit;
+
+    font-size: 11px;
+
+    font-weight: 550;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        transform 0.2s ease;
+}
+
+.partner-card input,
+.partner-card select {
+    height: 42px;
+
+    padding: 0 12px;
+}
+
+.partner-card textarea {
+    min-height: 85px;
+
+    padding: 10px 12px;
+
+    resize: vertical;
+
+    line-height: 1.55;
+}
+
+.partner-card input::placeholder,
+.partner-card textarea::placeholder {
+    color: #A5A8AE;
+}
+
+.partner-card input:hover,
+.partner-card select:hover,
+.partner-card textarea:hover {
+    border-color:
+        rgba(30, 99, 233, 0.35);
+}
+
+.partner-card input:focus,
+.partner-card select:focus,
+.partner-card textarea:focus {
+    border-color: #1E63E9;
+
+    box-shadow:
+        0 0 0 3px rgba(30, 99, 233, 0.09);
+
+    transform: translateY(-1px);
+}
+
+.partner-card input[name="gst"],
+.partner-card input[name="pan"] {
+    text-transform: uppercase;
+}
+
+/* =========================================================
+   SUBMIT AREA
+========================================================= */
+
+.form-submit-area {
+    display: flex;
+    align-items: center;
+
+    gap: 20px;
+
+    margin-top: 25px;
+
+    padding-top: 19px;
+
+    border-top:
+        1px solid rgba(11, 45, 107, 0.08);
+}
+
+.form-security {
+    flex: 1;
+
+    display: flex;
+    align-items: flex-start;
+
+    gap: 7px;
+
+    color: #858990;
+
+    font-size: 9px;
+
+    line-height: 1.5;
+}
+
+.form-security svg {
+    flex-shrink: 0;
+
+    color: #1E63E9;
+}
+
+/* Submit */
+
+.submit-btn {
+    min-width: 195px;
+
+    height: 46px;
+
+    padding: 0 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1E63E9,
+            #7315C7
+        );
+
+    color: #ffffff;
+
+    font-family: inherit;
+
+    font-size: 11px;
+
+    font-weight: 850;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 10px 24px rgba(11, 45, 107, 0.20);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        opacity 0.2s ease;
+}
+
+.submit-btn svg {
+    color: #FF8A00;
+
+    transition:
+        transform 0.2s ease;
+}
+
+.submit-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 14px 30px rgba(11, 45, 107, 0.27);
+}
+
+.submit-btn:hover:not(:disabled) svg {
+    transform: translateX(4px);
+}
+
+.submit-btn:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.submit-btn:disabled {
+    opacity: 0.65;
+
+    cursor: not-allowed;
+
+    box-shadow: none;
+}
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .partner-wrapper {
+        grid-template-columns:
+            minmax(300px, 0.85fr)
+            minmax(520px, 1.25fr);
+
+        gap: 30px;
+    }
+
+    .partner-card {
+        padding: 28px 27px 30px;
+    }
+
+    .partner-intro h1 {
+        font-size: 46px;
+    }
+
+    .partner-intro-text {
+        font-size: 13px;
+    }
+
+    .benefit-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================================
+   MOBILE / SMALL LAPTOP
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .partner-page {
+        padding: 35px 18px 50px;
+        margin-top: 10px;
+    }
+
+    .partner-wrapper {
+        grid-template-columns: 1fr;
+
+        max-width: 720px;
+
+        gap: 30px;
+    }
+
+    .partner-intro {
+        text-align: center;
+    }
+
+    .partner-intro-text {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .partner-visual {
+        max-width: 500px;
+
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .partner-benefits {
+        text-align: left;
+    }
+
+    .benefit-list {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .partner-trust-row {
+        justify-content: center;
+    }
+
+    .partner-card {
+        animation-name: partnerCardMobile;
+    }
+}
+
+@keyframes partnerCardMobile {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .partner-page {
+        padding: 22px 12px 35px;
+        margin-top: 0;
+    }
+
+    .partner-wrapper {
+        gap: 22px;
+    }
+
+    .partner-intro {
+        padding: 5px 0;
+    }
+
+    .partner-intro-badge {
+        padding: 7px 11px;
+
+        margin-bottom: 15px;
+
+        font-size: 8px;
+    }
+
+    .partner-intro h1 {
+        font-size: 36px;
+
+        letter-spacing: -1.3px;
+    }
+
+    .partner-intro-text {
+        margin-top: 14px;
+
+        font-size: 11px;
+
+        line-height: 1.65;
+    }
+
+    /* Visual */
+
+    .partner-visual {
+        height: 170px;
+
+        margin: 15px auto 20px;
+    }
+
+    .visual-main-icon {
+        width: 78px;
+        height: 78px;
+
+        border-radius: 20px;
+    }
+
+    .visual-main-icon svg {
+        width: 40px;
+        height: 40px;
+    }
+
+    .orbit-a {
+        width: 125px;
+        height: 125px;
+    }
+
+    .orbit-b {
+        width: 170px;
+        height: 95px;
+    }
+
+    .orbit-c {
+        width: 210px;
+        height: 140px;
+    }
+
+    .floating-icon {
+        width: 38px;
+        height: 38px;
+
+        border-radius: 10px;
+    }
+
+    .floating-icon svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    .visual-mini-card {
+        right: 1%;
+
+        padding: 8px 11px;
+    }
+
+    .visual-mini-card strong {
+        font-size: 9px;
+    }
+
+    .visual-mini-card span {
+        font-size: 7px;
+    }
+
+    /* Benefits */
+
+    .partner-benefits h3 {
+        font-size: 14px;
+    }
+
+    .benefit-list {
+        grid-template-columns: 1fr;
+    }
+
+    .benefit-item {
+        padding: 11px;
+    }
+
+    .benefit-item strong {
+        font-size: 10px;
+    }
+
+    .benefit-item p {
+        font-size: 9px;
+    }
+
+    .partner-trust-row {
+        gap: 10px 14px;
+    }
+
+    .partner-trust-row div {
+        font-size: 8px;
+    }
+
+    /* Form */
+
+    .partner-card {
+        padding: 22px 17px 24px;
+
+        border-radius: 17px;
+    }
+
+    .form-top {
+        gap: 11px;
+
+        padding-bottom: 17px;
+
+        margin-bottom: 18px;
+    }
+
+    .form-top-icon {
+        width: 42px;
+        height: 42px;
+    }
+
+    .form-top span {
+        font-size: 8px;
+    }
+
+    .form-top h2 {
+        font-size: 18px;
+    }
+
+    .form-top p {
+        font-size: 9px;
+    }
+
+    .form-section-title {
+        margin-top: 20px;
+    }
+
+    .form-section-title h3 {
+        font-size: 11px;
+    }
+
+    .form-section-title span {
+        font-size: 8px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+
+        gap: 12px;
+    }
+
+    .grid > div.full {
+        grid-column: auto;
+    }
+
+    .partner-card label {
+        font-size: 9px;
+    }
+
+    .partner-card input,
+    .partner-card select {
+        height: 42px;
+
+        font-size: 10px;
+    }
+
+    .partner-card textarea {
+        min-height: 85px;
+
+        font-size: 10px;
+    }
+
+    .form-submit-area {
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 12px;
+    }
+
+    .form-security {
+        font-size: 8px;
+    }
+
+    .submit-btn {
+        width: 100%;
+
+        height: 45px;
+
+        font-size: 10px;
+    }
+}
+
+/* =========================================================
+   VERY SMALL MOBILE
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .partner-page {
+        padding-left: 8px;
+        padding-right: 8px;
+         margin-top: 0;
+    }
+
+    .partner-intro h1 {
+        font-size: 32px;
+    }
+
+    .partner-intro-text {
+        font-size: 10px;
+    }
+
+    .partner-card {
+        padding: 19px 13px 21px;
+    }
+
+    .form-top h2 {
+        font-size: 16px;
+    }
+
+    .form-top p {
+        font-size: 8px;
+    }
+
+    .partner-card label {
+        font-size: 8.5px;
+    }
+
+    .partner-card input,
+    .partner-card select,
+    .partner-card textarea {
+        font-size: 9.5px;
+    }
+}
+
+/* =========================================================
+   ACCESSIBILITY
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .partner-intro,
+    .partner-card,
+    .visual-main-icon,
+    .floating-icon,
+    .orbit-a,
+    .orbit-b {
+        animation: none !important;
+    }
+
+    .partner-card *,
+    .partner-intro * {
+        transition: none !important;
+    }
+}
+
+
+/* =========================================================
+   CERTED TECHNOLOGIES - GLOBAL PAGE CSS
+   PART 1 / 2
+   ========================================================= */
+
+/* ---------- GOOGLE FONT ---------- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap');
+
+
+/* ---------- GLOBAL RESET ---------- */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background: #F4F7FD;
+    color: #16223B;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================================================
+   PARTNER / BECOME A PARTNER PAGE
+   ========================================================= */
+
+.partner-page {
+    min-height: 100vh;
+    width: 100%;
+    /* margin-top: 62px; */
+    background:
+        radial-gradient(
+            circle at 8% 12%,
+            rgba(30, 99, 233, 0.16),
+            transparent 27%
+        ),
+        radial-gradient(
+            circle at 92% 82%,
+            rgba(255, 138, 0, 0.18),
+            transparent 25%
+        ),
+        #F4F7FD;
+    overflow: hidden;
+}
+
+
+/* ---------- PARTNER HERO ---------- */
+
+.partner-hero {
+    width: 100%;
+    min-height: 500px;
+    padding: 75px 7% 60px;
+
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 55px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1E63E9 0%,
+            #4A3FD8 52%,
+            #7315C7 100%
+        );
+
+    position: relative;
+    overflow: hidden;
+}
+
+.partner-hero::before {
+    content: "";
+    position: absolute;
+    width: 380px;
+    height: 380px;
+    border-radius: 50%;
+    background: rgba(255, 138, 0, 0.13);
+    top: -180px;
+    right: -100px;
+}
+
+.partner-hero::after {
+    content: "";
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    bottom: -170px;
+    left: 30%;
+}
+
+
+/* ---------- PARTNER HERO CONTENT ---------- */
+
+.partner-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+}
+
+.partner-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 9px 15px;
+    border-radius: 50px;
+
+    background: rgba(255, 255, 255, 0.13);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+
+    margin-bottom: 20px;
+}
+
+.partner-hero-title {
+    font-family: "Manrope", sans-serif;
+    font-size: clamp(42px, 5vw, 64px);
+    line-height: 1.05;
+    font-weight: 800;
+    color: #ffffff;
+
+    max-width: 650px;
+    margin-bottom: 20px;
+}
+
+.partner-hero-title span {
+    color: #FF8A00;
+}
+
+.partner-hero-text {
+    max-width: 610px;
+    color: rgba(255, 255, 255, 0.88);
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+
+/* ---------- PARTNER HERO STATS ---------- */
+
+.partner-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.partner-stat {
+    min-width: 120px;
+    padding: 13px 17px;
+
+    border-radius: 13px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+
+    backdrop-filter: blur(8px);
+}
+
+.partner-stat strong {
+    display: block;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 3px;
+}
+
+.partner-stat span {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 10px;
+    font-weight: 600;
+}
+
+
+/* ---------- PARTNER HERO VISUAL ---------- */
+
+.partner-hero-visual {
+    min-height: 370px;
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 2;
+}
+
+.partner-orbit {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.17);
+}
+
+.partner-orbit-one {
+    width: 330px;
+    height: 330px;
+}
+
+.partner-orbit-two {
+    width: 245px;
+    height: 245px;
+}
+
+.partner-orbit-three {
+    width: 165px;
+    height: 165px;
+}
+
+.partner-main-icon {
+    width: 112px;
+    height: 112px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 30px;
+
+    color: #0B2D6B;
+    background: #ffffff;
+
+    box-shadow:
+        0 25px 60px rgba(11, 45, 107, 0.3),
+        0 0 0 10px rgba(255, 255, 255, 0.08);
+
+    position: relative;
+    z-index: 4;
+}
+
+.partner-main-icon svg {
+    width: 52px;
+    height: 52px;
+}
+
+
+/* ---------- PARTNER FLOATING CARDS ---------- */
+
+.partner-floating {
+    position: absolute;
+    z-index: 5;
+
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    padding: 11px 14px;
+
+    background: rgba(255, 255, 255, 0.96);
+    border-radius: 13px;
+
+    box-shadow: 0 14px 35px rgba(11, 45, 107, 0.2);
+
+    animation: partnerFloat 4s ease-in-out infinite;
+}
+
+.partner-floating svg {
+    color: #0B2D6B;
+    width: 19px;
+    height: 19px;
+}
+
+.partner-floating span {
+    color: #0B2D6B;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.partner-floating-one {
+    top: 48px;
+    right: 8%;
+}
+
+.partner-floating-two {
+    bottom: 65px;
+    left: 2%;
+    animation-delay: 0.8s;
+}
+
+.partner-floating-three {
+    bottom: 20px;
+    right: 10%;
+    animation-delay: 1.5s;
+}
+
+@keyframes partnerFloat {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+
+/* =========================================================
+   PARTNER MAIN SECTION
+   ========================================================= */
+
+.partner-main {
+    width: 100%;
+    padding: 70px 7% 85px;
+
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: start;
+    gap: 55px;
+
+    position: relative;
+}
+
+
+/* ---------- PARTNER BENEFITS ---------- */
+
+.partner-benefits {
+    padding-top: 10px;
+}
+
+.partner-section-label {
+    color: #1E63E9;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+
+    margin-bottom: 10px;
+}
+
+.partner-section-title {
+    color: #0B2D6B;
+    font-family: "Manrope", sans-serif;
+    font-size: clamp(28px, 3.5vw, 42px);
+    line-height: 1.15;
+    font-weight: 800;
+
+    margin-bottom: 15px;
+}
+
+.partner-section-text {
+    color: #5A606D;
+    font-size: 14px;
+    line-height: 1.75;
+
+    max-width: 500px;
+    margin-bottom: 28px;
+}
+
+
+/* ---------- PARTNER BENEFIT LIST ---------- */
+
+.partner-benefit-list {
+    display: grid;
+    gap: 13px;
+}
+
+.partner-benefit {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+
+    padding: 14px;
+
+    border-radius: 14px;
+    background: #ffffff;
+    border: 1px solid rgba(11, 45, 107, 0.08);
+
+    box-shadow: 0 8px 24px rgba(11, 45, 107, 0.05);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.partner-benefit:hover {
+    transform: translateX(5px);
+    box-shadow: 0 14px 32px rgba(11, 45, 107, 0.1);
+}
+
+.partner-benefit-icon {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 11px;
+    background: rgba(30, 99, 233, 0.12);
+    color: #0B2D6B;
+}
+
+.partner-benefit-icon svg {
+    width: 19px;
+    height: 19px;
+}
+
+.partner-benefit h4 {
+    color: #242C3D;
+    font-size: 13px;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.partner-benefit p {
+    color: #6D7380;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   PARTNER FORM CARD
+   ========================================================= */
+
+.partner-form-card {
+    width: 100%;
+    padding: 30px;
+
+    background: #ffffff;
+    border-radius: 22px;
+
+    border: 1px solid rgba(11, 45, 107, 0.08);
+
+    box-shadow:
+        0 20px 55px rgba(11, 45, 107, 0.09);
+
+    position: relative;
+}
+
+.partner-form-header {
+    margin-bottom: 25px;
+}
+
+.partner-form-header h2 {
+    color: #0B2D6B;
+    font-family: "Manrope", sans-serif;
+    font-size: 23px;
+    font-weight: 800;
+    margin-bottom: 7px;
+}
+
+.partner-form-header p {
+    color: #7B818C;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+
+/* ---------- PARTNER FORM ---------- */
+
+.partner-form {
+    display: grid;
+    gap: 18px;
+}
+
+.partner-form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.partner-field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.partner-field label {
+    color: #404857;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+}
+
+.partner-field input,
+.partner-field select,
+.partner-field textarea {
+    width: 100%;
+
+    border: 1px solid #D8DDE6;
+    border-radius: 10px;
+
+    background: #F9FAFC;
+    color: #282F3E;
+
+    font-size: 11px;
+    outline: none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+.partner-field input,
+.partner-field select {
+    height: 43px;
+    padding: 0 13px;
+}
+
+.partner-field textarea {
+    min-height: 85px;
+    padding: 12px 13px;
+    resize: vertical;
+}
+
+.partner-field input::placeholder,
+.partner-field textarea::placeholder {
+    color: #A2A8B3;
+}
+
+.partner-field input:focus,
+.partner-field select:focus,
+.partner-field textarea:focus {
+    border-color: #1E63E9;
+    background: #ffffff;
+
+    box-shadow:
+        0 0 0 3px rgba(30, 99, 233, 0.11);
+}
+
+
+/* ---------- PARTNER SUBMIT ---------- */
+
+.partner-submit {
+    width: 100%;
+    height: 47px;
+
+    border: none;
+    border-radius: 11px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    color: #ffffff;
+    background:
+        linear-gradient(
+            135deg,
+            #1E63E9,
+            #7315C7
+        );
+
+    font-size: 12px;
+    font-weight: 800;
+
+    box-shadow:
+        0 10px 25px rgba(11, 45, 107, 0.22);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.partner-submit:hover {
+    transform: translateY(-2px);
+    box-shadow:
+        0 14px 32px rgba(11, 45, 107, 0.3);
+}
+
+.partner-submit:active {
+    transform: translateY(0);
+}
+
+.partner-submit svg {
+    width: 16px;
+    height: 16px;
+}
+
+
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 850px) {
+
+    .partner-hero {
+        padding-top: 55px;
+    }
+
+    .partner-hero-title {
+        font-size: clamp(38px, 7vw, 54px);
+    }
+
+    .partner-main {
+        padding: 55px 5% 65px;
+    }
+
+    .partner-form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .partner-form-card {
+        padding: 25px;
+    }
+
+
+    /* LOGIN */
+
+    .login-page {
+        padding: 35px 5%;
+    }
+
+    .login-wrapper {
+        gap: 28px;
+    }
+
+    .login-intro-text h1 {
+        font-size: clamp(38px, 7vw, 55px);
+    }
+
+    .login-visual {
+        height: 220px;
+    }
+
+    .login-orbit.orbit-one {
+        width: 215px;
+        height: 215px;
+    }
+
+    .login-orbit.orbit-two {
+        width: 160px;
+        height: 160px;
+    }
+
+    .login-orbit.orbit-three {
+        width: 105px;
+        height: 105px;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    /* ---------- PARTNER ---------- */
+
+    .partner-hero {
+        min-height: auto;
+
+        padding: 48px 20px 35px;
+
+        gap: 20px;
+    }
+
+    .partner-badge {
+        font-size: 9px;
+        padding: 8px 12px;
+    }
+
+    .partner-hero-title {
+        font-size: 38px;
+        line-height: 1.08;
+    }
+
+    .partner-hero-text {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .partner-stats {
+        gap: 8px;
+    }
+
+    .partner-stat {
+        min-width: 105px;
+        padding: 10px 12px;
+    }
+
+    .partner-stat strong {
+        font-size: 17px;
+    }
+
+    .partner-stat span {
+        font-size: 9px;
+    }
+
+    .partner-hero-visual {
+        min-height: 245px;
+    }
+
+    .partner-orbit-one {
+        width: 230px;
+        height: 230px;
+    }
+
+    .partner-orbit-two {
+        width: 170px;
+        height: 170px;
+    }
+
+    .partner-orbit-three {
+        width: 115px;
+        height: 115px;
+    }
+
+    .partner-main-icon {
+        width: 82px;
+        height: 82px;
+        border-radius: 22px;
+    }
+
+    .partner-main-icon svg {
+        width: 38px;
+        height: 38px;
+    }
+
+    .partner-floating {
+        padding: 8px 10px;
+    }
+
+    .partner-floating span {
+        font-size: 8px;
+    }
+
+    .partner-floating-one {
+        top: 5px;
+        right: 0;
+    }
+
+    .partner-floating-two {
+        bottom: 20px;
+        left: 0;
+    }
+
+    .partner-floating-three {
+        bottom: 0;
+        right: 0;
+    }
+
+    .partner-main {
+        padding: 45px 20px 55px;
+        gap: 35px;
+    }
+
+    .partner-section-title {
+        font-size: 31px;
+    }
+
+    .partner-section-text {
+        font-size: 13px;
+    }
+
+    .partner-form-card {
+        padding: 21px 17px;
+        border-radius: 17px;
+    }
+
+    .partner-form-header h2 {
+        font-size: 21px;
+    }
+
+    .partner-field input,
+    .partner-field select {
+        height: 44px;
+    }
+
+
+    /* ---------- LOGIN ---------- */
+
+    .login-page {
+        min-height: 100vh;
+        padding: 25px 16px 35px;
+
+        align-items: flex-start;
+    }
+
+    .login-wrapper {
+        width: 100%;
+        gap: 20px;
+    }
+
+    .login-intro {
+        width: 100%;
+    }
+
+    .login-badge {
+        margin-bottom: 14px;
+        font-size: 8px;
+        padding: 7px 11px;
+    }
+
+    .login-intro-text h1 {
+        font-size: 38px;
+        line-height: 1.07;
+        margin-bottom: 13px;
+    }
+
+    .login-intro-text > p {
+        font-size: 12px;
+        line-height: 1.65;
+        margin-bottom: 15px;
+    }
+
+    .login-visual {
+        height: 180px;
+        margin-bottom: 14px;
+    }
+
+    .login-orbit.orbit-one {
+        width: 175px;
+        height: 175px;
+    }
+
+    .login-orbit.orbit-two {
+        width: 130px;
+        height: 130px;
+    }
+
+    .login-orbit.orbit-three {
+        width: 90px;
+        height: 90px;
+    }
+
+    .login-main-icon {
+        width: 70px;
+        height: 70px;
+        border-radius: 19px;
+    }
+
+    .login-main-icon svg {
+        width: 32px;
+        height: 32px;
+    }
+
+    .login-floating {
+        padding: 7px 9px;
+        gap: 5px;
+    }
+
+    .login-floating svg {
+        width: 14px;
+        height: 14px;
+    }
+
+    .login-floating span {
+        font-size: 7px;
+    }
+
+    .login-floating-one {
+        top: 3px;
+        left: 0;
+    }
+
+    .login-floating-two {
+        top: 42px;
+        right: 0;
+    }
+
+    .login-floating-three {
+        bottom: 0;
+        left: 5%;
+    }
+
+    .login-features {
+        gap: 7px;
+    }
+
+    .login-feature {
+        min-height: 70px;
+        padding: 10px;
+    }
+
+    .login-feature-icon {
+        width: 25px;
+        height: 25px;
+        margin-bottom: 6px;
+    }
+
+    .login-feature-icon svg {
+        width: 13px;
+        height: 13px;
+    }
+
+    .login-feature h4 {
+        font-size: 8px;
+    }
+
+    .login-card {
+        padding: 25px 19px;
+        border-radius: 19px;
+    }
+
+    .login-card::before {
+        left: 25px;
+        right: 25px;
+    }
+
+    .login-card-header {
+        margin-bottom: 21px;
+    }
+
+    .login-icon-box {
+        width: 47px;
+        height: 47px;
+        border-radius: 14px;
+        margin-bottom: 12px;
+    }
+
+    .login-icon-box svg {
+        width: 22px;
+        height: 22px;
+    }
+
+    .login-card-header h2 {
+        font-size: 22px;
+    }
+
+    .login-card-header p {
+        font-size: 10px;
+    }
+
+    .login-form {
+        gap: 14px;
+    }
+
+    .login-input-wrapper {
+        height: 45px;
+    }
+
+    .login-input-wrapper input {
+        font-size: 11px;
+    }
+
+    .login-submit {
+        height: 46px;
+        font-size: 11px;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 380px) {
+
+    .partner-hero-title {
+        font-size: 32px;
+    }
+
+    .partner-hero-text {
+        font-size: 12px;
+    }
+
+    .partner-stats {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .partner-stat {
+        min-width: 0;
+    }
+
+    .partner-section-title {
+        font-size: 27px;
+    }
+
+
+    /* LOGIN */
+
+    .login-page {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .login-intro-text h1 {
+        font-size: 32px;
+    }
+
+    .login-intro-text > p {
+        font-size: 11px;
+    }
+
+    .login-features {
+        grid-template-columns: 1fr;
+    }
+
+    .login-feature {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+
+        min-height: auto;
+    }
+
+    .login-feature-icon {
+        margin-bottom: 0;
+        flex-shrink: 0;
+    }
+
+    .login-card {
+        padding: 22px 15px;
+    }
+}
+
+
+/* =========================================================
+   ACCESSIBILITY / REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+
+/* =========================================================
+   HIDE SCROLLBAR
+   ========================================================= */
+
+.partner-page,
+.login-page {
+    scrollbar-width: none;
+}
+
+.partner-page::-webkit-scrollbar,
+.login-page::-webkit-scrollbar {
+    display: none;
+}
+
+
+
+
+
+/* =========================================================
+   TRAINER REGISTER — PART 1
+   HERO + MAIN + FORM CARDS
+========================================================= */
+
+.trainer-register-page {
+    width: 100%;
+    min-height: 100vh;
+    background: #F5F7FB;
+    color: #21252D;
+    overflow-x: hidden;
+}
+
+
+/* ================= HERO ================= */
+
+.trainer-register-hero {
+    position: relative;
+    min-height: 555px;
+margin-top: 15px;
+    padding: 75px 7% 70px;
+
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+
+    gap: 60px;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(30, 99, 233, 0.35),
+            transparent 28%
+        ),
+        linear-gradient(
+            125deg,
+            #1E63E9 0%,
+            #3A4FE0 48%,
+            #7315C7 100%
+        );
+}
+
+
+.trainer-register-hero::before {
+    content: "";
+
+    position: absolute;
+
+    width: 430px;
+    height: 430px;
+
+    right: -150px;
+    top: -160px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(255,255,255,0.12);
+}
+
+
+.trainer-register-hero::after {
+    content: "";
+
+    position: absolute;
+
+    width: 300px;
+    height: 300px;
+
+    left: -150px;
+    bottom: -180px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(255,255,255,0.08);
+}
+
+
+/* ================= HERO CONTENT ================= */
+
+.trainer-hero-content {
+    position: relative;
+    z-index: 3;
+
+    max-width: 700px;
+}
+
+
+.trainer-badge {
+    width: fit-content;
+
+    display: inline-flex;
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 9px 15px;
+
+    color: #ffffff;
+
+    background: rgba(255,255,255,0.10);
+
+    border: 1px solid rgba(255,255,255,0.25);
+
+    border-radius: 100px;
+
+    backdrop-filter: blur(10px);
+
+    font-size: 11px;
+    font-weight: 800;
+
+    letter-spacing: 1.2px;
+
+    margin-bottom: 22px;
+}
+
+
+.trainer-hero-title {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-family: "Manrope", "Inter", sans-serif;
+
+    font-size: clamp(42px, 5vw, 65px);
+
+    line-height: 1.05;
+
+    font-weight: 800;
+
+    letter-spacing: -1.8px;
+}
+
+
+.trainer-hero-title span {
+    display: block;
+
+    margin-top: 5px;
+
+    color: #FF8A00;
+}
+
+
+.trainer-hero-subtitle {
+    max-width: 650px;
+
+    margin: 24px 0 30px;
+
+    color: rgba(255,255,255,0.86);
+
+    font-size: 17px;
+
+    line-height: 1.75;
+
+    font-weight: 400;
+}
+
+
+.trainer-hero-points {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 14px;
+}
+
+
+.trainer-hero-point {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 9px 13px;
+
+    color: #ffffff;
+
+    background: rgba(255,255,255,0.08);
+
+    border: 1px solid rgba(255,255,255,0.12);
+
+    border-radius: 8px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+
+.trainer-hero-point svg {
+    color: #FF8A00;
+
+    flex-shrink: 0;
+}
+
+
+/* ================= HERO VISUAL ================= */
+
+.trainer-hero-visual {
+    position: relative;
+
+    min-height: 410px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    z-index: 2;
+}
+
+
+.trainer-visual-orbit {
+    position: absolute;
+
+    border: 1px solid rgba(255,255,255,0.16);
+
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+
+.trainer-orbit-one {
+    width: 330px;
+    height: 330px;
+
+    animation: trainerRotate 18s linear infinite;
+}
+
+
+.trainer-orbit-two {
+    width: 430px;
+    height: 430px;
+
+    animation: trainerRotateReverse 24s linear infinite;
+}
+
+
+.trainer-orbit-three {
+    width: 250px;
+    height: 250px;
+
+    border-style: dashed;
+
+    animation: trainerRotate 14s linear infinite;
+}
+
+
+.trainer-visual-main {
+    position: relative;
+
+    z-index: 4;
+
+    width: 205px;
+    height: 205px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 13px;
+
+    color: #ffffff;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,0.19),
+            rgba(255,255,255,0.06)
+        );
+
+    border: 1px solid rgba(255,255,255,0.22);
+
+    box-shadow:
+        0 25px 70px rgba(11, 45, 107,0.30),
+        inset 0 1px 0 rgba(255,255,255,0.20);
+
+    backdrop-filter: blur(15px);
+
+    animation: trainerFloat 4s ease-in-out infinite;
+}
+
+
+.trainer-visual-main svg {
+    color: #FF8A00;
+}
+
+
+.trainer-visual-main strong {
+    display: block;
+
+    text-align: center;
+
+    font-size: 22px;
+
+    font-weight: 900;
+
+    letter-spacing: 2px;
+}
+
+
+.trainer-visual-main span {
+    display: block;
+
+    margin-top: 3px;
+
+    text-align: center;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    color: rgba(255,255,255,0.75);
+}
+
+
+/* ================= FLOATING CARDS ================= */
+
+.trainer-floating-card {
+    position: absolute;
+
+    z-index: 6;
+
+    min-width: 165px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 11px;
+
+    padding: 13px 15px;
+
+    background: rgba(255,255,255,0.96);
+
+    border-radius: 13px;
+
+    box-shadow:
+        0 18px 40px rgba(11, 45, 107,0.22);
+
+    animation: trainerFloat 4s ease-in-out infinite;
+}
+
+
+.trainer-floating-icon {
+    width: 39px;
+    height: 39px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #0B2D6B;
+
+    background: #EAF0FB;
+
+    border-radius: 10px;
+}
+
+
+.trainer-floating-card strong {
+    display: block;
+
+    color: #222833;
+
+    font-size: 13px;
+
+    font-weight: 800;
+}
+
+
+.trainer-floating-card span {
+    display: block;
+
+    margin-top: 2px;
+
+    color: #71767F;
+
+    font-size: 10px;
+
+    font-weight: 600;
+}
+
+
+/* .trainer-card-one {
+    top: 40px;
+    right: 2px;
+
+    animation-delay: -1s;
+}
+
+
+.trainer-card-two {
+    left: 5px;
+    bottom: 58px;
+
+    animation-delay: -2s;
+}
+
+
+.trainer-card-three {
+    right: 10px;
+    bottom: 20px;
+
+    animation-delay: -3s;
+} */
+
+
+/* ================= MAIN ================= */
+
+.trainer-register-main {
+    width: min(1180px, 92%);
+
+    margin: 0 auto;
+
+    padding: 75px 0 90px;
+}
+
+
+/* ================= HEADING ================= */
+
+.trainer-form-heading {
+    max-width: 760px;
+
+    margin: 0 auto 42px;
+
+    text-align: center;
+}
+
+
+.trainer-section-label {
+    display: inline-block;
+
+    margin-bottom: 10px;
+
+    color: #1E63E9;
+
+    font-size: 11px;
+
+    font-weight: 900;
+
+    letter-spacing: 1.8px;
+}
+
+
+.trainer-form-heading h2 {
+    margin: 0;
+
+    color: #1D2432;
+
+    font-family: "Manrope", "Inter", sans-serif;
+
+    font-size: clamp(30px, 4vw, 42px);
+
+    line-height: 1.15;
+
+    font-weight: 800;
+
+    letter-spacing: -0.8px;
+}
+
+
+.trainer-form-heading p {
+    max-width: 650px;
+
+    margin: 14px auto 0;
+
+    color: #71767F;
+
+    font-size: 16px;
+
+    line-height: 1.7;
+}
+
+
+/* ================= ERROR ================= */
+
+.trainer-form-error {
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 22px;
+
+    padding: 13px 16px;
+
+    color: #a52b39;
+
+    background: #fff1f2;
+
+    border: 1px solid #ffd2d7;
+
+    border-radius: 10px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+
+/* ================= FORM ================= */
+
+.trainer-registration-form {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 22px;
+}
+
+
+/* ================= CARD ================= */
+
+.trainer-form-card {
+    background: #ffffff;
+
+    border: 1px solid #E3E8F1;
+
+    border-radius: 18px;
+
+    padding: 30px;
+
+    box-shadow:
+        0 8px 30px rgba(11, 45, 107,0.055);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+
+.trainer-form-card:hover {
+    border-color: #C9D5ED;
+
+    box-shadow:
+        0 15px 40px rgba(11, 45, 107,0.09);
+}
+
+
+/* ================= CARD HEADING ================= */
+
+.trainer-card-heading {
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    margin-bottom: 26px;
+}
+
+
+.trainer-card-icon {
+    width: 44px;
+    height: 44px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #0B2D6B;
+
+    background:
+        linear-gradient(
+            135deg,
+            #EBF1FC,
+            #DEE7F9
+        );
+
+    border-radius: 12px;
+}
+
+
+.trainer-card-heading h3 {
+    margin: 0;
+
+    color: #222731;
+
+    font-size: 18px;
+
+    line-height: 1.3;
+
+    font-weight: 800;
+}
+
+
+.trainer-card-heading p {
+    margin: 4px 0 0;
+
+    color: #80848B;
+
+    font-size: 12px;
+
+    line-height: 1.5;
+}
+
+
+/* ================= FORM GRID ================= */
+
+.trainer-form-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 21px 18px;
+}
+
+
+.trainer-field {
+    min-width: 0;
+}
+
+
+.trainer-field label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #393E47;
+
+    font-size: 12px;
+
+    font-weight: 800;
+}
+
+
+.trainer-field label span {
+    margin-left: 3px;
+
+    color: #d04457;
+}
+
+
+/* ================= INPUT ================= */
+
+.trainer-input-wrap {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+}
+
+
+.trainer-input-wrap > svg {
+    position: absolute;
+
+    left: 13px;
+
+    color: #8C93A1;
+
+    pointer-events: none;
+
+    transition: color 0.2s ease;
+}
+
+
+.trainer-input-wrap input,
+.trainer-input-wrap select {
+    width: 100%;
+
+    height: 47px;
+
+    padding: 0 14px 0 42px;
+
+    color: #2D3139;
+
+    background: #FAFBFD;
+
+    border: 1px solid #D8DDE6;
+
+    border-radius: 9px;
+
+    outline: none;
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+
+.trainer-input-wrap input::placeholder {
+    color: #A3A7B0;
+}
+
+
+.trainer-input-wrap input:focus,
+.trainer-input-wrap select:focus {
+    background: #ffffff;
+
+    border-color: #1E63E9;
+
+    box-shadow:
+        0 0 0 3px rgba(30, 99, 233,0.10);
+}
+
+
+.trainer-input-wrap:focus-within > svg {
+    color: #0B2D6B;
+}
+
+
+/* ================= SELECT ================= */
+
+.select-wrap select {
+    cursor: pointer;
+
+    appearance: none;
+
+    -webkit-appearance: none;
+}
+
+
+.select-wrap::after {
+    content: "⌄";
+
+    position: absolute;
+
+    right: 15px;
+
+    color: #777D89;
+
+    font-size: 17px;
+
+    pointer-events: none;
+}
+
+
+.select-wrap select:disabled {
+    opacity: 0.55;
+
+    cursor: not-allowed;
+}
+
+/* =========================================================
+   TRAINER REGISTER — PART 2
+   SKILLS + RESUME + SUBMIT
+========================================================= */
+
+
+/* ================= TEXTAREA ================= */
+
+.trainer-full-field {
+    width: 100%;
+}
+
+
+.trainer-field textarea {
+    width: 100%;
+
+    min-height: 130px;
+
+    padding: 14px 15px;
+
+    resize: vertical;
+
+    color: #2D3139;
+
+    background: #FAFBFD;
+
+    border: 1px solid #D8DDE6;
+
+    border-radius: 10px;
+
+    outline: none;
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+.trainer-field textarea::placeholder {
+    color: #A3A7B0;
+}
+
+
+.trainer-field textarea:focus {
+    background: #ffffff;
+
+    border-color: #1E63E9;
+
+    box-shadow:
+        0 0 0 3px rgba(30, 99, 233,0.10);
+}
+
+
+/* ================= SKILLS ================= */
+
+.trainer-skills-container {
+    width: 100%;
+}
+
+
+.trainer-technology-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 10px;
+}
+
+
+.trainer-tech-option {
+    position: relative;
+
+    min-height: 48px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    padding: 9px 11px;
+
+    background: #FAFBFD;
+
+    border: 1px solid #DEE2EB;
+
+    border-radius: 9px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+.trainer-tech-option:hover {
+    border-color: #A8B9DC;
+
+    transform: translateY(-1px);
+
+    background: #ffffff;
+}
+
+
+.trainer-tech-option.active {
+    background: #EDF2FB;
+
+    border-color: #1E63E9;
+
+    box-shadow:
+        0 5px 15px rgba(11, 45, 107,0.07);
+}
+
+
+.trainer-tech-option input {
+    position: absolute;
+
+    opacity: 0;
+
+    pointer-events: none;
+}
+
+
+.trainer-tech-check {
+    width: 21px;
+    height: 21px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #ffffff;
+
+    border: 1.5px solid #C7CDD8;
+
+    border-radius: 6px;
+
+    background: #ffffff;
+
+    transition: all 0.2s ease;
+}
+
+
+.trainer-tech-option.active .trainer-tech-check {
+    background: #0B2D6B;
+
+    border-color: #0B2D6B;
+}
+
+
+.trainer-tech-name {
+    color: #4B4F57;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    line-height: 1.3;
+}
+
+
+.trainer-tech-option.active .trainer-tech-name {
+    color: #0B2D6B;
+}
+
+
+/* ================= SELECTED SKILLS ================= */
+
+.trainer-selected-skills {
+    margin-top: 22px;
+
+    padding: 17px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #F7FAFF,
+            #F0F4FB
+        );
+
+    border: 1px solid #D7DFF0;
+
+    border-radius: 12px;
+}
+
+
+.trainer-selected-title {
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    color: #0B2D6B;
+
+    font-size: 12px;
+
+    font-weight: 800;
+}
+
+
+.trainer-selected-title svg {
+    color: #4cba75;
+}
+
+
+.trainer-selected-title b {
+    min-width: 22px;
+    height: 22px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-left: 3px;
+
+    color: #ffffff;
+
+    background: #0B2D6B;
+
+    border-radius: 50%;
+
+    font-size: 10px;
+}
+
+
+.trainer-skill-chips {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    margin-top: 13px;
+}
+
+
+.trainer-skill-chip {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 5px;
+
+    padding: 7px 9px 7px 11px;
+
+    color: #3D4961;
+
+    background: #ffffff;
+
+    border: 1px solid #D0D9EB;
+
+    border-radius: 100px;
+
+    font-size: 11px;
+
+    font-weight: 700;
+}
+
+
+.trainer-skill-chip button {
+    width: 19px;
+    height: 19px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 0;
+
+    color: #6A7180;
+
+    background: #EBEEF5;
+
+    border: 0;
+
+    border-radius: 50%;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+
+.trainer-skill-chip button:hover {
+    color: #ffffff;
+
+    background: #0B2D6B;
+}
+
+
+/* ================= RESUME ================= */
+
+.trainer-resume-area {
+    width: 100%;
+}
+
+
+.trainer-upload-box {
+    min-height: 145px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    padding: 22px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #F9FBFE,
+            #F2F5FC
+        );
+
+    border: 1.5px dashed #B9C6DF;
+
+    border-radius: 13px;
+
+    cursor: pointer;
+
+    transition:
+        border-color 0.2s ease,
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.trainer-upload-box:hover {
+    border-color: #1E63E9;
+
+    background: #F0F5FF;
+
+    transform: translateY(-1px);
+}
+
+
+.trainer-upload-icon {
+    width: 57px;
+    height: 57px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #0B2D6B;
+
+    background: #E3EAF8;
+
+    border-radius: 14px;
+}
+
+
+.trainer-upload-content {
+    flex: 1;
+}
+
+
+.trainer-upload-content strong {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: #2A2F39;
+
+    font-size: 15px;
+
+    font-weight: 800;
+}
+
+
+.trainer-upload-content span {
+    color: #848992;
+
+    font-size: 12px;
+}
+
+
+.trainer-upload-button {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    padding: 10px 15px;
+
+    color: #ffffff;
+
+    background: #0B2D6B;
+
+    border-radius: 8px;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    white-space: nowrap;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.trainer-upload-box:hover .trainer-upload-button {
+    background: #1E63E9;
+
+    transform: translateX(2px);
+}
+
+
+/* ================= SELECTED RESUME ================= */
+
+.trainer-resume-selected {
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+
+    padding: 16px;
+
+    background: #F8FAFD;
+
+    border: 1px solid #D4DBE8;
+
+    border-radius: 12px;
+}
+
+
+.trainer-resume-file-icon {
+    width: 48px;
+    height: 48px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #0B2D6B;
+
+    background: #E4EAF7;
+
+    border-radius: 10px;
+}
+
+
+.trainer-resume-info {
+    flex: 1;
+
+    min-width: 0;
+}
+
+
+.trainer-resume-info strong {
+    display: block;
+
+    overflow: hidden;
+
+    color: #2D323B;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    text-overflow: ellipsis;
+
+    white-space: nowrap;
+}
+
+
+.trainer-resume-info span {
+    display: block;
+
+    margin-top: 3px;
+
+    color: #848993;
+
+    font-size: 11px;
+}
+
+
+.trainer-remove-resume {
+    width: 35px;
+    height: 35px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #747B88;
+
+    background: #EAEDF2;
+
+    border: 0;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+
+.trainer-remove-resume:hover {
+    color: #ffffff;
+
+    background: #d04457;
+}
+
+
+/* ================= SUBMIT ================= */
+
+.trainer-submit-area {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 5px 4px 10px;
+}
+
+
+.trainer-submit-note {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: #70757F;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+
+.trainer-submit-note svg {
+    color: #4cba75;
+
+    flex-shrink: 0;
+}
+
+
+.trainer-register-btn {
+    min-width: 215px;
+
+    height: 50px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 9px;
+
+    padding: 0 22px;
+
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            135deg,
+            #1E63E9,
+            #5A2BD5
+        );
+
+    border: 0;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 9px 22px rgba(11, 45, 107,0.20);
+
+    cursor: pointer;
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+
+.trainer-register-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+
+    background:
+        linear-gradient(
+            135deg,
+            #1E63E9,
+            #7315C7
+        );
+
+    box-shadow:
+        0 13px 28px rgba(11, 45, 107,0.26);
+}
+
+
+.trainer-register-btn:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+
+.trainer-register-btn:disabled {
+    opacity: 0.7;
+
+    cursor: not-allowed;
+}
+
+
+/* ================= LOADER ================= */
+
+.trainer-loader {
+    width: 17px;
+    height: 17px;
+
+    border: 2px solid rgba(255,255,255,0.35);
+
+    border-top-color: #ffffff;
+
+    border-radius: 50%;
+
+    animation: trainerSpin 0.75s linear infinite;
+}
+
+
+/* ================= ANIMATIONS ================= */
+
+@keyframes trainerFloat {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+
+@keyframes trainerRotate {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+@keyframes trainerRotateReverse {
+
+    from {
+        transform: rotate(360deg);
+    }
+
+    to {
+        transform: rotate(0deg);
+    }
+}
+
+
+@keyframes trainerSpin {
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* =========================================================
+   TRAINER REGISTER — PART 3
+   TABLET + MOBILE RESPONSIVE
+========================================================= */
+
+
+/* ================= TABLET ================= */
+
+@media (max-width: 1050px) {
+
+    .trainer-register-hero {
+        grid-template-columns: 1fr;
+
+        text-align: center;
+
+        padding-top: 65px;
+
+        padding-bottom: 45px;
+
+        gap: 20px;
+    }
+
+
+    .trainer-hero-content {
+        max-width: 760px;
+
+        margin: 0 auto;
+    }
+
+
+    .trainer-badge {
+        margin-left: auto;
+
+        margin-right: auto;
+    }
+
+
+    .trainer-hero-subtitle {
+        margin-left: auto;
+
+        margin-right: auto;
+    }
+
+
+    .trainer-hero-points {
+        justify-content: center;
+    }
+
+
+    .trainer-hero-visual {
+        min-height: 350px;
+    }
+
+
+    .trainer-floating-card {
+        min-width: 145px;
+    }
+
+
+    .trainer-technology-grid {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+    }
+
+
+    .trainer-form-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 700px) {
+
+    .trainer-register-hero {
+        min-height: auto;
+
+        padding: 50px 20px 35px;
+
+        gap: 5px;
+    }
+
+
+    .trainer-hero-title {
+        font-size: 39px;
+
+        letter-spacing: -1.2px;
+    }
+
+
+    .trainer-hero-subtitle {
+        font-size: 14px;
+
+        line-height: 1.7;
+
+        margin-top: 18px;
+
+        margin-bottom: 23px;
+    }
+
+
+    .trainer-hero-points {
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 8px;
+    }
+
+
+    .trainer-hero-point {
+        justify-content: center;
+
+        font-size: 11px;
+    }
+
+
+    /* Hero Visual */
+
+    .trainer-hero-visual {
+        min-height: 290px;
+
+        margin-top: 5px;
+    }
+
+
+    .trainer-orbit-one {
+        width: 235px;
+
+        height: 235px;
+    }
+
+
+    .trainer-orbit-two {
+        width: 300px;
+
+        height: 300px;
+    }
+
+
+    .trainer-orbit-three {
+        width: 180px;
+
+        height: 180px;
+    }
+
+
+    .trainer-visual-main {
+        width: 145px;
+
+        height: 145px;
+    }
+
+
+    .trainer-visual-main svg {
+        width: 46px;
+
+        height: 46px;
+    }
+
+
+    .trainer-visual-main strong {
+        font-size: 17px;
+    }
+
+
+    .trainer-visual-main span {
+        font-size: 7px;
+    }
+
+
+    /* Floating Cards */
+
+    .trainer-floating-card {
+        min-width: 125px;
+
+        padding: 9px;
+
+        gap: 7px;
+    }
+
+
+    .trainer-floating-icon {
+        width: 32px;
+
+        height: 32px;
+    }
+
+
+    .trainer-floating-icon svg {
+        width: 16px;
+
+        height: 16px;
+    }
+
+
+    .trainer-floating-card strong {
+        font-size: 10px;
+    }
+
+
+    .trainer-floating-card span {
+        font-size: 8px;
+    }
+
+
+    .trainer-card-one {
+        top: 20px;
+
+        right: -2px;
+    }
+
+
+    .trainer-card-two {
+        left: -2px;
+
+        bottom: 35px;
+    }
+
+
+    .trainer-card-three {
+        right: 0;
+
+        bottom: 5px;
+    }
+
+
+    /* Main */
+
+    .trainer-register-main {
+        width: 94%;
+
+        padding: 50px 0 60px;
+    }
+
+
+    .trainer-form-heading {
+        margin-bottom: 30px;
+    }
+
+
+    .trainer-form-heading h2 {
+        font-size: 30px;
+    }
+
+
+    .trainer-form-heading p {
+        font-size: 13px;
+    }
+
+
+    /* Cards */
+
+    .trainer-form-card {
+        padding: 20px 16px;
+
+        border-radius: 14px;
+    }
+
+
+    .trainer-card-heading {
+        margin-bottom: 21px;
+    }
+
+
+    .trainer-card-icon {
+        width: 40px;
+
+        height: 40px;
+    }
+
+
+    .trainer-card-heading h3 {
+        font-size: 16px;
+    }
+
+
+    .trainer-card-heading p {
+        font-size: 11px;
+    }
+
+
+    /* Form */
+
+    .trainer-form-grid {
+        grid-template-columns: 1fr;
+
+        gap: 17px;
+    }
+
+
+    .trainer-input-wrap input,
+    .trainer-input-wrap select {
+        height: 45px;
+
+        font-size: 12px;
+    }
+
+
+    /* Skills */
+
+    .trainer-technology-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 8px;
+    }
+
+
+    .trainer-tech-option {
+        min-height: 45px;
+
+        padding: 8px;
+    }
+
+
+    .trainer-tech-name {
+        font-size: 10px;
+    }
+
+
+    .trainer-tech-check {
+        width: 19px;
+
+        height: 19px;
+    }
+
+
+    /* Resume */
+
+    .trainer-upload-box {
+        flex-wrap: wrap;
+
+        padding: 17px;
+    }
+
+
+    .trainer-upload-content {
+        min-width: calc(100% - 80px);
+    }
+
+
+    .trainer-upload-button {
+        width: 100%;
+
+        justify-content: center;
+    }
+
+
+    /* Submit */
+
+    .trainer-submit-area {
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 15px;
+    }
+
+
+    .trainer-submit-note {
+        justify-content: center;
+
+        text-align: center;
+    }
+
+
+    .trainer-register-btn {
+        width: 100%;
+    }
+}
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 420px) {
+
+    .trainer-register-hero {
+        padding-left: 15px;
+margin-top: 0;
+        padding-right: 15px;
+    }
+
+
+    .trainer-hero-title {
+        font-size: 34px;
+    }
+
+
+    .trainer-hero-subtitle {
+        font-size: 13px;
+    }
+
+
+    .trainer-hero-visual {
+        min-height: 265px;
+    }
+
+
+    .trainer-floating-card {
+        min-width: 110px;
+
+        transform: scale(0.88);
+    }
+
+
+    .trainer-register-main {
+        width: 95%;
+    }
+
+
+    .trainer-form-card {
+        padding: 18px 13px;
+    }
+
+
+    .trainer-technology-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .trainer-tech-option {
+        min-height: 43px;
+    }
+
+
+    .trainer-skill-chip {
+        font-size: 10px;
+    }
+
+
+    .trainer-upload-box {
+        align-items: flex-start;
+    }
+
+
+    .trainer-upload-content strong {
+        font-size: 13px;
+    }
+
+
+    .trainer-upload-content span {
+        font-size: 10px;
+    }
+}
+
+
+/* ================= HIDE SCROLLBAR ================= */
+
+.trainer-register-page::-webkit-scrollbar {
+    width: 0;
+
+    height: 0;
+}
+
+
+.trainer-register-page {
+    scrollbar-width: none;
+}
+
+
+.certed-footer-social {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.certed-social-link {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #ffffff;
+    text-decoration: none;
+
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.certed-social-link svg {
+    display: block;
+}
+
+.certed-social-link:hover {
+    transform: translateY(-5px);
+    background: #7315C7;
+    border-color: #7315C7;
+    box-shadow: 0 10px 25px rgba(115, 21, 199, 0.35);
+}
+
+.certed-social-link:active {
+    transform: translateY(-2px);
+}
+
+@media (max-width: 576px) {
+    .certed-footer-social {
+        gap: 8px;
+    }
+
+    .certed-social-link {
+        width: 38px;
+        height: 38px;
+        border-radius: 10px;
+    }
+}
+
+
+.submit-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+}
+
+.submit-spinner {
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(255, 255, 255, 0.35);
+    border-top-color: #ffffff;
+    border-radius: 50%;
+    animation: partnerSpin 0.7s linear infinite;
+}
+
+@keyframes partnerSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.submit-btn:disabled {
+    opacity: 0.75;
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   TRAINER REGISTER — PROFESSIONAL CATEGORY + SKILL GROUPS
+========================================================= */
+
+/* ---------- Professional Category fields ---------- */
+
+.trainer-form-group {
+    min-width: 0;
+}
+
+.trainer-form-group > label {
+    display: block;
+    margin-bottom: 8px;
+    color: #393E47;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.trainer-form-group input[type="text"],
+.trainer-form-group select {
+    width: 100%;
+    height: 47px;
+    padding: 0 14px;
+
+    color: #2D3139;
+    background: #FAFBFD;
+
+    border: 1px solid #D8DDE6;
+    border-radius: 9px;
+    outline: none;
+
+    font-family: inherit;
+    font-size: 13px;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+.trainer-form-group input[type="text"]::placeholder {
+    color: #A3A7B0;
+}
+
+.trainer-form-group input[type="text"]:focus,
+.trainer-form-group select:focus {
+    background: #ffffff;
+    border-color: #1E63E9;
+    box-shadow: 0 0 0 3px rgba(30, 99, 233, 0.10);
+}
+
+.trainer-form-group select {
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    padding-right: 38px;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%237f7789' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+}
+
+
+/* ---------- Skill groups (Technical / Engineering) ---------- */
+
+.trainer-skill-group {
+    margin-bottom: 22px;
+}
+
+.trainer-skill-group:last-of-type {
+    margin-bottom: 0;
+}
+
+.trainer-skill-group-title {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    margin: 0 0 12px;
+    padding-bottom: 8px;
+
+    color: #0B2D6B;
+    font-size: 13px;
+    font-weight: 800;
+
+    border-bottom: 1px solid #E9EDF6;
+}
+
+.trainer-skill-group-title::before {
+    content: "";
+    width: 4px;
+    height: 16px;
+    border-radius: 10px;
+    background: #FF8A00;
+}
+
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 700px) {
+    .trainer-form-group input[type="text"],
+    .trainer-form-group select {
+        height: 45px;
+        font-size: 12px;
+    }
+
+    .trainer-skill-group-title {
+        font-size: 12px;
+    }
+}
+
+
+/* =========================================================
+   TRAINER REGISTER — SEARCH + SKILL PICKER + SEARCHABLE SELECT
+   (Page.css ke sabse end mein paste karein)
+========================================================= */
+
+/* ---------- Professional Category fields ---------- */
+
+.trainer-form-group {
+    min-width: 0;
+}
+
+.trainer-form-group > label {
+    display: block;
+    margin-bottom: 8px;
+    color: #393E47;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.trainer-form-group input[type="text"],
+.trainer-form-group select {
+    width: 100%;
+    height: 47px;
+    padding: 0 14px;
+    color: #2D3139;
+    background: #FAFBFD;
+    border: 1px solid #D8DDE6;
+    border-radius: 9px;
+    outline: none;
+    font-family: inherit;
+    font-size: 13px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.trainer-form-group input[type="text"]::placeholder {
+    color: #A3A7B0;
+}
+
+.trainer-form-group input[type="text"]:focus,
+.trainer-form-group select:focus {
+    background: #ffffff;
+    border-color: #1E63E9;
+    box-shadow: 0 0 0 3px rgba(30, 99, 233, 0.10);
+}
+
+.trainer-form-group select {
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    padding-right: 38px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%237f7789' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+}
+
+
+/* ---------- Skill picker ---------- */
+
+.trainer-skill-picker {
+    width: 100%;
+}
+
+.trainer-search-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.trainer-search-box > svg {
+    position: absolute;
+    left: 14px;
+    color: #8C93A1;
+    pointer-events: none;
+}
+
+.trainer-search-box input {
+    width: 100%;
+    height: 48px;
+    padding: 0 44px 0 43px;
+    color: #2D3139;
+    background: #FAFBFD;
+    border: 1px solid #D8DDE6;
+    border-radius: 10px;
+    outline: none;
+    font-family: inherit;
+    font-size: 13px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.trainer-search-box input::placeholder {
+    color: #A3A7B0;
+}
+
+.trainer-search-box input:focus {
+    background: #ffffff;
+    border-color: #1E63E9;
+    box-shadow: 0 0 0 3px rgba(30, 99, 233, 0.10);
+}
+
+.trainer-search-clear {
+    position: absolute;
+    right: 10px;
+    width: 26px;
+    height: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    color: #6A7180;
+    background: #EBEEF5;
+    border: 0;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.trainer-search-clear:hover {
+    color: #ffffff;
+    background: #0B2D6B;
+}
+
+/* Branch tabs */
+
+.trainer-branch-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 14px;
+    padding-bottom: 4px;
+    overflow-x: auto;
+    scrollbar-width: thin;
+}
+
+.trainer-branch-tab {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 14px;
+    color: #535862;
+    background: #FAFBFD;
+    border: 1px solid #DEE2EB;
+    border-radius: 100px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+}
+
+.trainer-branch-tab:hover {
+    border-color: #A8B9DC;
+    background: #ffffff;
+}
+
+.trainer-branch-tab.active {
+    color: #ffffff;
+    background: #0B2D6B;
+    border-color: #0B2D6B;
+}
+
+.trainer-branch-tab b {
+    min-width: 19px;
+    height: 19px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 5px;
+    color: #0B2D6B;
+    background: #FF8A00;
+    border-radius: 100px;
+    font-size: 10px;
+}
+
+/* Meta row */
+
+.trainer-skill-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 10px;
+    color: #848992;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.trainer-clear-all {
+    padding: 5px 10px;
+    color: #d04457;
+    background: #fff1f2;
+    border: 1px solid #ffd2d7;
+    border-radius: 100px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.trainer-clear-all:hover {
+    color: #ffffff;
+    background: #d04457;
+}
+
+/* Scrollable list */
+
+.trainer-skill-scroll {
+    max-height: 430px;
+    overflow-y: auto;
+    padding: 4px 6px 4px 2px;
+    scrollbar-width: thin;
+    scrollbar-color: #B9C6DF transparent;
+}
+
+.trainer-skill-scroll::-webkit-scrollbar {
+    width: 6px;
+}
+
+.trainer-skill-scroll::-webkit-scrollbar-thumb {
+    background: #B9C6DF;
+    border-radius: 10px;
+}
+
+.trainer-skill-group {
+    margin-bottom: 22px;
+}
+
+.trainer-skill-group:last-child {
+    margin-bottom: 0;
+}
+
+.trainer-skill-group-title {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 0 0 12px;
+    padding-bottom: 8px;
+    color: #0B2D6B;
+    font-size: 13px;
+    font-weight: 800;
+    border-bottom: 1px solid #E9EDF6;
+}
+
+.trainer-skill-group-title::before {
+    content: "";
+    width: 4px;
+    height: 16px;
+    border-radius: 10px;
+    background: #FF8A00;
+}
+
+.trainer-skill-block {
+    margin-bottom: 16px;
+}
+
+.trainer-skill-subject {
+    margin: 0 0 8px;
+    color: #6E7687;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+}
+
+.trainer-skill-empty {
+    padding: 30px 15px;
+    text-align: center;
+    color: #848992;
+    background: #F8FAFD;
+    border: 1px dashed #D4DBE8;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+
+/* ---------- Searchable select (State / City) ---------- */
+
+.trainer-searchable {
+    position: relative;
+    width: 100%;
+}
+
+.trainer-searchable-trigger {
+    width: 100%;
+    height: 47px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 14px;
+    color: #2D3139;
+    background: #FAFBFD;
+    border: 1px solid #D8DDE6;
+    border-radius: 9px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 13px;
+    text-align: left;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.trainer-searchable-trigger > svg:first-child {
+    color: #8C93A1;
+    flex-shrink: 0;
+}
+
+.trainer-searchable-trigger > span {
+    flex: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.trainer-searchable-trigger > span.placeholder {
+    color: #A3A7B0;
+}
+
+.trainer-searchable-arrow {
+    flex-shrink: 0;
+    color: #777D89;
+    transition: transform 0.2s ease;
+}
+
+.trainer-searchable-trigger.open {
+    background: #ffffff;
+    border-color: #1E63E9;
+    box-shadow: 0 0 0 3px rgba(30, 99, 233, 0.10);
+}
+
+.trainer-searchable-trigger.open .trainer-searchable-arrow {
+    transform: rotate(180deg);
+}
+
+.trainer-searchable.disabled .trainer-searchable-trigger {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.trainer-searchable-menu {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    right: 0;
+    z-index: 50;
+    background: #ffffff;
+    border: 1px solid #D9E1F1;
+    border-radius: 11px;
+    box-shadow: 0 18px 40px rgba(11, 45, 107, 0.16);
+    overflow: hidden;
+}
+
+.trainer-searchable-search {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    border-bottom: 1px solid #EAEEF6;
+}
+
+.trainer-searchable-search > svg {
+    position: absolute;
+    left: 22px;
+    color: #8C93A1;
+    pointer-events: none;
+}
+
+.trainer-searchable-search input {
+    width: 100%;
+    height: 38px;
+    padding: 0 12px 0 34px;
+    color: #2D3139;
+    background: #FAFBFD;
+    border: 1px solid #D8DDE6;
+    border-radius: 8px;
+    outline: none;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.trainer-searchable-search input:focus {
+    border-color: #1E63E9;
+}
+
+.trainer-searchable-list {
+    max-height: 235px;
+    margin: 0;
+    padding: 6px;
+    overflow-y: auto;
+    list-style: none;
+    scrollbar-width: thin;
+}
+
+.trainer-searchable-list li {
+    padding: 10px 12px;
+    color: #424752;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 12.5px;
+    font-weight: 600;
+    transition: background 0.15s ease, color 0.15s ease;
+}
+
+.trainer-searchable-list li:hover {
+    background: #EDF2FB;
+    color: #0B2D6B;
+}
+
+.trainer-searchable-list li.selected {
+    background: #0B2D6B;
+    color: #ffffff;
+}
+
+.trainer-searchable-list li.trainer-searchable-empty {
+    cursor: default;
+    text-align: center;
+    color: #848992;
+}
+
+.trainer-searchable-list li.trainer-searchable-empty:hover {
+    background: transparent;
+    color: #848992;
+}
+
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 700px) {
+    .trainer-form-group input[type="text"],
+    .trainer-form-group select,
+    .trainer-searchable-trigger {
+        height: 45px;
+        font-size: 12px;
+    }
+
+    .trainer-search-box input {
+        height: 45px;
+        font-size: 12px;
+    }
+
+    .trainer-skill-scroll {
+        max-height: 380px;
+    }
+
+    .trainer-branch-tab {
+        padding: 8px 12px;
+        font-size: 11px;
+    }
+}
+
+.trainer-hero-visual {
+    position: relative;
+    min-height: 560px;
+}
+
+.trainer-floating-card {
+    position: absolute;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.10);
+    max-width: 205px;
+}
+
+.trainer-floating-card strong,
+.trainer-floating-card span {
+    display: block;
+}
+
+.trainer-floating-card strong {
+    font-size: 12px;
+    line-height: 1.4;
+    color: #172554;
+}
+
+.trainer-floating-card span {
+    font-size: 10px;
+    line-height: 1.4;
+    color: #64748b;
+}
+
+.trainer-floating-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+/* Eight card positions */
+
+.trainer-card-one {
+    top: 5%;
+    left: 0;
+}
+
+.trainer-card-two {
+    top: 19%;
+    right: 0;
+}
+
+.trainer-card-three {
+    top: 35%;
+    left: -3%;
+}
+
+.trainer-card-four {
+    top: 48%;
+    right: -2%;
+}
+
+.trainer-card-five {
+    bottom: 24%;
+    left: 0;
+}
+
+.trainer-card-six {
+    bottom: 11%;
+    right: 0;
+}
+
+.trainer-card-seven {
+    bottom: 1%;
+    left: 10%;
+}
+
+.trainer-card-eight {
+    top: 0;
+    right: 8%;
+}
+
+.trainer-visual-main {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+@media (max-width: 768px) {
+    .trainer-hero-visual {
+        min-height: 520px;
+        margin: 20px 8px 0;
+    }
+
+    .trainer-floating-card {
+        max-width: 170px;
+        padding: 8px;
+        gap: 7px;
+    }
+
+    .trainer-floating-card strong {
+        font-size: 11px;
+    }
+
+    .trainer-floating-card span {
+        font-size: 9px;
+    }
+
+    .trainer-floating-icon {
+        width: 29px;
+        height: 29px;
+    }
+
+    .trainer-card-one { left: 0; }
+    .trainer-card-two { right: 0; }
+    .trainer-card-three { left: 0; }
+    .trainer-card-four { right: 0; }
+    .trainer-card-five { left: 0; }
+    .trainer-card-six { right: 0; }
+    .trainer-card-seven { left: 0; }
+    .trainer-card-eight { right: 0; }
+}
+
+
+/* =========================================
+   EXPERIENCE & EDUCATION FORM UI
+========================================= */
+
+/* Entry cards */
+.trainer-experience-entry,
+.trainer-education-entry {
+    width: 100%;
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1px solid #DEE5F3 !important;
+    border-radius: 14px !important;
+    padding: 22px !important;
+    margin-bottom: 20px !important;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.trainer-experience-entry:hover,
+.trainer-education-entry:hover {
+    border-color: #B8C8E8 !important;
+    box-shadow: 0 4px 16px rgba(11, 45, 107, 0.05);
+}
+
+/* Entry heading */
+.trainer-experience-entry h4,
+.trainer-education-entry h4 {
+    margin: 0;
+    color: #0B2D6B;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+/* Field layout */
+.trainer-experience-entry .trainer-form-grid,
+.trainer-education-entry .trainer-form-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px 28px;
+    width: 100%;
+}
+
+/* Individual fields */
+.trainer-experience-entry .trainer-field,
+.trainer-education-entry .trainer-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 0;
+    width: 100%;
+}
+
+/* Labels */
+.trainer-experience-entry .trainer-field label,
+.trainer-education-entry .trainer-field label {
+    color: #202E4B;
+    font-size: 14px;
+    font-weight: 650;
+    line-height: 1.4;
+}
+
+/* Inputs and textareas */
+.trainer-experience-entry .trainer-field input,
+.trainer-experience-entry .trainer-field textarea,
+.trainer-education-entry .trainer-field input,
+.trainer-education-entry .trainer-field textarea {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    border: 1px solid #D5DCEB;
+    border-radius: 9px;
+    background: #FBFCFE;
+    color: #172748;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 400;
+    padding: 12px 14px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+/* Input height */
+.trainer-experience-entry .trainer-field input,
+.trainer-education-entry .trainer-field input {
+    height: 46px;
+}
+
+/* Textarea */
+.trainer-experience-entry .trainer-field textarea,
+.trainer-education-entry .trainer-field textarea {
+    min-height: 110px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+/* Placeholder */
+.trainer-experience-entry .trainer-field input::placeholder,
+.trainer-experience-entry .trainer-field textarea::placeholder,
+.trainer-education-entry .trainer-field input::placeholder,
+.trainer-education-entry .trainer-field textarea::placeholder {
+    color: #9AA3B5;
+    opacity: 1;
+}
+
+/* Focus */
+.trainer-experience-entry .trainer-field input:focus,
+.trainer-experience-entry .trainer-field textarea:focus,
+.trainer-education-entry .trainer-field input:focus,
+.trainer-education-entry .trainer-field textarea:focus {
+    border-color: #1E63E9;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(30, 99, 233, 0.12);
+}
+
+/* Description takes full row */
+.trainer-experience-entry .trainer-full-field {
+    grid-column: 1 / -1;
+}
+
+/* Add buttons */
+.trainer-experience-entry + .trainer-register-btn,
+.trainer-education-entry + .trainer-register-btn {
+    margin-top: 2px;
+}
+
+/* Remove buttons */
+.trainer-experience-entry button,
+.trainer-education-entry button {
+    font-family: inherit;
+}
+
+.trainer-experience-entry button[style],
+.trainer-education-entry button[style] {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Responsive tablet */
+@media (max-width: 900px) {
+    .trainer-experience-entry .trainer-form-grid,
+    .trainer-education-entry .trainer-form-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+}
+
+/* Responsive mobile */
+@media (max-width: 600px) {
+    .trainer-experience-entry,
+    .trainer-education-entry {
+        padding: 15px !important;
+    }
+
+    .trainer-experience-entry .trainer-form-grid,
+    .trainer-education-entry .trainer-form-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .trainer-experience-entry .trainer-full-field {
+        grid-column: auto;
+    }
+
+    .trainer-experience-entry h4,
+    .trainer-education-entry h4 {
+        font-size: 15px;
+    }
+}

@@ -1,0 +1,513 @@
+/* =========================================================
+   CREATE JOB PAGE
+========================================================= */
+
+.create-job-page {
+  width: 100%;
+  min-height: 100%;
+  padding: 28px;
+  background: #f8fafc;
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.create-job-header {
+  width: 100%;
+  margin-bottom: 24px;
+}
+
+.create-job-header-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.create-job-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  color: #475569;
+
+  padding: 9px 13px;
+  border-radius: 8px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.create-job-back-btn:hover {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+.create-job-title-icon {
+  width: 44px;
+  height: 44px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 11px;
+
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.create-job-header h1 {
+  margin: 0;
+
+  font-size: 24px;
+  font-weight: 700;
+
+  color: #0f172a;
+}
+
+.create-job-header p {
+  margin: 4px 0 0;
+
+  font-size: 13px;
+  color: #64748b;
+}
+
+
+/* =========================================================
+   FORM CARD
+========================================================= */
+
+.create-job-form-card {
+  width: 100%;
+  max-width: 1100px;
+
+  margin: 0 auto;
+
+  background: #ffffff;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+
+  box-shadow:
+    0 4px 15px rgba(15, 23, 42, 0.06);
+
+  overflow: hidden;
+}
+
+
+/* =========================================================
+   CARD HEADER
+========================================================= */
+
+.create-job-card-header {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 22px 26px;
+
+  border-bottom: 1px solid #e2e8f0;
+
+  background: #ffffff;
+}
+
+.create-job-card-icon {
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 9px;
+
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.create-job-card-header h2 {
+  margin: 0;
+
+  font-size: 17px;
+  font-weight: 700;
+
+  color: #0f172a;
+}
+
+.create-job-card-header p {
+  margin: 4px 0 0;
+
+  font-size: 12px;
+  color: #64748b;
+}
+
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.create-job-form-card form {
+  padding: 26px;
+}
+
+.create-job-form-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 20px 22px;
+}
+
+
+/* =========================================================
+   FORM GROUP
+========================================================= */
+
+.create-job-form-group {
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.create-job-form-group label {
+  margin-bottom: 8px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  color: #334155;
+}
+
+.create-job-form-group label span {
+  color: #ef4444;
+}
+
+.create-job-form-group small {
+  margin-top: 6px;
+
+  font-size: 11px;
+  color: #64748b;
+}
+
+.create-job-full-width {
+  grid-column: 1 / -1;
+}
+
+
+/* =========================================================
+   INPUT WRAPPER
+========================================================= */
+
+.create-job-input-wrapper {
+  min-height: 44px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 10px;
+
+  padding: 0 13px;
+
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.create-job-input-wrapper:focus-within {
+  border-color: #2563eb;
+
+  box-shadow:
+    0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+.create-job-input-wrapper svg {
+  flex-shrink: 0;
+  color: #64748b;
+}
+
+.create-job-input-wrapper input,
+.create-job-input-wrapper select {
+  width: 100%;
+
+  height: 42px;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: #0f172a;
+
+  font-size: 13px;
+
+  font-family: inherit;
+}
+
+.create-job-input-wrapper input::placeholder {
+  color: #94a3b8;
+}
+
+.create-job-input-wrapper select {
+  cursor: pointer;
+}
+
+
+/* =========================================================
+   TEXTAREA
+========================================================= */
+
+.create-job-textarea-wrapper {
+  display: flex;
+  align-items: flex-start;
+
+  gap: 10px;
+
+  padding: 12px 13px;
+
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.create-job-textarea-wrapper:focus-within {
+  border-color: #2563eb;
+
+  box-shadow:
+    0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+.create-job-textarea-wrapper svg {
+  flex-shrink: 0;
+
+  margin-top: 2px;
+
+  color: #64748b;
+}
+
+.create-job-textarea-wrapper textarea {
+  width: 100%;
+
+  min-height: 150px;
+
+  border: none;
+  outline: none;
+
+  resize: vertical;
+
+  background: transparent;
+
+  font-family: inherit;
+
+  font-size: 13px;
+  line-height: 1.6;
+
+  color: #0f172a;
+}
+
+.create-job-textarea-wrapper textarea::placeholder {
+  color: #94a3b8;
+}
+
+
+/* =========================================================
+   APPROVAL BOX
+========================================================= */
+
+.create-job-approval-box {
+  margin-top: 26px;
+
+  padding: 16px 18px;
+
+  border: 1px solid #dbeafe;
+  border-radius: 10px;
+
+  background: #f8fbff;
+}
+
+.create-job-approval-title {
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+
+  color: #2563eb;
+
+  font-size: 14px;
+}
+
+.create-job-approval-box p {
+  margin: 7px 0 0;
+
+  padding-left: 27px;
+
+  color: #64748b;
+
+  font-size: 12px;
+
+  line-height: 1.6;
+}
+
+.create-job-approval-box strong {
+  color: #334155;
+}
+
+
+/* =========================================================
+   ACTION BUTTONS
+========================================================= */
+
+.create-job-actions {
+  display: flex;
+
+  justify-content: flex-end;
+  align-items: center;
+
+  gap: 12px;
+
+  margin-top: 28px;
+
+  padding-top: 22px;
+
+  border-top: 1px solid #e2e8f0;
+}
+
+.create-job-cancel-btn,
+.create-job-save-btn {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  min-height: 42px;
+
+  padding: 0 18px;
+
+  border-radius: 8px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+}
+
+.create-job-cancel-btn {
+  border: 1px solid #cbd5e1;
+
+  background: #ffffff;
+
+  color: #475569;
+}
+
+.create-job-cancel-btn:hover {
+  background: #f8fafc;
+}
+
+.create-job-save-btn {
+  border: 1px solid #2563eb;
+
+  background: #2563eb;
+
+  color: #ffffff;
+}
+
+.create-job-save-btn:hover {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+}
+
+.create-job-save-btn:disabled,
+.create-job-cancel-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .create-job-page {
+    padding: 20px;
+  }
+
+  .create-job-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .create-job-full-width {
+    grid-column: auto;
+  }
+}
+
+
+@media (max-width: 600px) {
+
+  .create-job-page {
+    padding: 14px;
+  }
+
+  .create-job-header-left {
+    align-items: flex-start;
+  }
+
+  .create-job-title-icon {
+    display: none;
+  }
+
+  .create-job-header h1 {
+    font-size: 20px;
+  }
+
+  .create-job-header p {
+    font-size: 12px;
+  }
+
+  .create-job-card-header {
+    padding: 18px;
+  }
+
+  .create-job-form-card form {
+    padding: 18px;
+  }
+
+  .create-job-form-grid {
+    gap: 16px;
+  }
+
+  .create-job-actions {
+    flex-direction: column-reverse;
+    align-items: stretch;
+  }
+
+  .create-job-cancel-btn,
+  .create-job-save-btn {
+    width: 100%;
+  }
+}

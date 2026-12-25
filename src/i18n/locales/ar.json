@@ -1,0 +1,97 @@
+
+{
+  "navbar": {
+    "home": "الرئيسية",
+    "findWork": "البحث عن عمل",
+    "findWorkDescription": "اكتشف فرصة التدريب القادمة",
+    "findJobs": "البحث عن وظائف",
+    "findJobsDescription": "تصفح وظائف المدربين المتاحة",
+    "freelanceProjects": "مشاريع العمل الحر",
+    "freelanceProjectsDescription": "اكتشف فرص العمل الحر المرنة",
+    "findFreelancers": "البحث عن مستقلين",
+    "hireTrainers": "توظيف المدربين",
+    "applications": "الطلبات",
+    "login": "تسجيل الدخول",
+    "joinTrainer": "انضم كمدرب",
+    "notifications": "الإشعارات",
+    "myAccount": "حسابي",
+    "dashboard": "لوحة التحكم",
+    "myProfile": "ملفي الشخصي",
+    "myApplications": "طلباتي",
+    "settings": "الإعدادات",
+    "signOut": "تسجيل الخروج"
+  },
+
+  "common": {
+    "account": "الحساب",
+    "userAccount": "حساب المستخدم",
+    "search": "بحث",
+    "filter": "تصفية",
+    "location": "الموقع",
+    "experience": "الخبرة",
+    "apply": "تقدم الآن",
+    "viewProfile": "عرض الملف الشخصي",
+    "selectLanguage": "اختر اللغة",
+    "mainNavigation": "التنقل الرئيسي",
+    "mobileNavigation": "التنقل عبر الهاتف",
+    "openMenu": "فتح القائمة",
+    "closeMenu": "إغلاق القائمة"
+  },
+
+  "home": {
+    "title": "اعثر على المدرب المستقل المناسب",
+    "subtitle": "تواصل مع مدربين ذوي خبرة لتلبية احتياجاتك التدريبية",
+    "search": "البحث عن المدربين",
+    "browseJobs": "تصفح الوظائف"
+  },
+
+  "login": {
+    "welcomeBadge": "مرحبًا بكم في CERTED",
+    "heroTitle1": "تمكين",
+    "heroHighlight1": " التعلم.",
+    "heroTitle2": "بناء",
+    "heroHighlight2": " المسارات المهنية.",
+    "heroDescription": "قم بالوصول إلى حساب CertED الخاص بك وإدارة التدريب والتعلم والفرص المهنية من خلال منصة قوية ومتكاملة.",
+
+    "platformTitle": "منصة CertED",
+    "platformSubtitle": "تعلّم • تواصل • تطوّر",
+
+    "featureTrainingTitle": "فرص التدريب",
+    "featureTrainingDescription": "الوصول إلى برامج تعليمية عالية الجودة",
+
+    "featureNetworkTitle": "الشبكة المهنية",
+    "featureNetworkDescription": "تواصل مع المدربين والشركاء",
+
+    "featureCareerTitle": "الفرص المهنية",
+    "featureCareerDescription": "اكتشف فرصًا مهنية جديدة",
+
+    "accountLogin": "تسجيل الدخول إلى الحساب",
+    "welcomeBack": "مرحبًا بعودتك!",
+    "signInDescription": "سجّل الدخول للمتابعة إلى حسابك.",
+
+    "emailLabel": "عنوان البريد الإلكتروني",
+    "emailPlaceholder": "أدخل عنوان بريدك الإلكتروني",
+
+    "passwordLabel": "كلمة المرور",
+    "passwordPlaceholder": "أدخل كلمة المرور",
+
+    "showPassword": "إظهار كلمة المرور",
+    "hidePassword": "إخفاء كلمة المرور",
+
+    "securityMessage": "معلومات تسجيل الدخول الخاصة بك محمية بشكل آمن.",
+
+    "loggingIn": "جارٍ تسجيل الدخول...",
+    "loginButton": "تسجيل الدخول إلى الحساب",
+
+    "noAccount": "ليس لديك حساب؟",
+    "registerNow": "سجل الآن",
+
+    "secureAccess": "دخول آمن",
+
+    "validation": "يرجى إدخال البريد الإلكتروني وكلمة المرور",
+    "success": "تم تسجيل الدخول بنجاح",
+    "invalidCredentials": "البريد الإلكتروني أو كلمة المرور غير صحيحة",
+    "serverError": "الخادم لا يستجيب. يرجى التحقق من خادم Spring Boot.",
+    "roleNotConfigured": "دور المستخدم غير مُهيأ: {{role}}"
+  }
+}
